@@ -4,10 +4,10 @@ Students, please look for a project that interests you in the table
 below. Before emailing project mentors, please do at least one project
 Test and post a link to your solution on the proposal's wiki page.
 
-| Proposal                        | Status | Mentors | Non-R languages? |
-|---------------------------------+--------+---------+------------------|
-| [[MENTORS-COPY-THIS-TEMPLATE]]      |        |         |                  |
-| [[New-MCMC-Algo][MCMC for ecological forecasting]] |        |         |                  |
+| Proposal                        | Status       | Mentors                  | Non-R languages? |
+|---------------------------------+--------------+--------------------------+------------------|
+| [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
+| [[New-MCMC-Algo][MCMC for ecological forecasting]] | Need student | TD Hocking, J Mihaljevic | C/C++            |
 
 
 Project ideas have a 'Status' column which describes the current
