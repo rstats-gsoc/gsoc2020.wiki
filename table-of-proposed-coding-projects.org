@@ -4,48 +4,10 @@ Students, please look for a project that interests you in the table
 below. Before emailing project mentors, please do at least one project
 Test and post a link to your solution on the proposal's wiki page.
 
-| Proposal                     | Status        | Mentors               | Non-R languages? |
-|------------------------------+---------------+-----------------------+------------------|
-| [[MENTORS: Copy this template!]] |               |                       |                  |
-| [[https://github.com/rstats-gsoc/gsoc2019/wiki/PRIMAL:-PaRametric-sImplex-Method-for-spArse-Learning][PRIMAL: PaRametric sImplex Method for spArse Learning]] | Potential Student Found| Xingguo Li, Tuo Zhao| C++ |
-| [[https://github.com/rstats-gsoc/gsoc2019/wiki/sentometrics][sentometrics]] | Potential student | S. Borms, D. Ardia, K. Bluteau| C++ |
-| [[Adding changes in second order structure to changepoint package.]] | Potential student | R Killick, J-L Chapman    | C                 |
-| [[Neural Network package validation]] | multiple potential students | P Kiener, C Dutang    |                  |
-| [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
-| [[RBerkeley]] | need students | B Rudis, J Ryan, TD Hocking    | C/C++       |
-| [[iregnet on CRAN]] | need students | TD Hocking, A Khare | C++|
-| [[Segmentor3IsBack]]             | need students | TD Hocking, G Rigaill | C++              |
-| [[data.table]]                   | need students | Matt Dowle            | C                |
-| [[xgboost loss functions]]                   | need students | P Cho, TD Hocking| C++                |
-| [[RcppMLPACK]]                   | need students | James Balamuta, Ryan Curtin, Dirk Eddelbuettel            | R, C++                |
-| [[highfrequency]]                   | Potential student | Kris Boudt, Dirk Eddelbuettel, Scott Payseur  | R, C++                |
-| [[file:fuzz-testing.org][Fuzz testing]] | need students | A Groce, J Hester| C++              |
-| [[Optimal Partitioning Algorithm for changepoint detection]] | need students | TD Hocking, G Rigaill| C++              |
-| [[COIN-OR Bridge and Solver]]    | need students | H. W. Borchers, tbd.  | C/C++, Python, Julia |
-|[[Translator from ggplot2 to Vega Lite]] | need students | Haley Jeppson, Ian Lyttle, Heike Hofmann | JavaScript (?), Python (?)
-| [[R Code Optimizer]]             | complete | [[https://www.cs.famaf.unc.edu.ar/~nicolasw/][N. Wolovick]], [[https://github.com/yihui][Yihui Xie]] | Maybe C |
-|[[https://github.com/rstats-gsoc/gsoc2019/wiki/Grinnellian-ecological-niches-and-ellipsoids-in-R][ellipsenm: Grinnellian ecological niches and ellipsoids in R]] |Potential student| [[https://github.com/luismurao][Luis Osorio-Olvera]], [[https://github.com/vijaybarve][Vijay Barve]], [[https://github.com/narayanibarve][Narayani Barve]]|        |
-| [[ARPM (Advanced Risk and Portfolio Management) Project]]                   | Potential student | [[https://github.com/erolbicero][Erol Biceroglu]]            | Python, Matlab                |
-| [[Enhancing Visualizations for Biodiversity Data]] | need students | Thiloshon Nagarajah, Vijay Barve, Tomer Gueta | JavaScript |
-| [[Developing a QA framework for the bdverse]] | need students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | |
-| [[sgdnet: efficient regularized GLMs for big data]] | potential student | Michael Weylandt, Johan Larsson | C++ |
-| [[Adding algo TCA and Market Impact models to the blotter package]] | multiple interested students | Jasen Mackie, Brian Peterson  | |
-| [[Multiple plotting engines for PerformanceAnalytics]] | needs students | Peter Carl, Brian Peterson, Justin Shea  | |
-| [[Optimization solver additions for PortfolioAnalytics]] | needs students | Brian Peterson, Peter Carl, Ross Bennett  | |
-| [[https://github.com/rstats-gsoc/gsoc2019/wiki/Geometric-sampling,-volume-and-optimization][Geometric sampling,-volume and optimization]] | Potential students | Vissarion Fysikopoulos, Elias Tsigaridas, Zafeirakis Zafeirakopoulos  | C++ |
-| [[https://github.com/rstats-gsoc/gsoc2019/wiki/Dynamic-Visualization-and-Fast-Computation-for-Convex-Clustering][clustRviz: Dynamic Visualization and Fast Computation for Convex Clustering]] | Students needed | Michael Weylandt, Genevera Allen | RcppEigen / Plotly (JS) |
-| [[Data Driven Exploration of the R Community]] | Potential student | Claudia Vitolo, Rick Pack, H.W. Borchers | HTML, Javascript |
-| [[gravitas: exploring probability distributions for bivariate temporal granularities, in large spatiotemporal sensor data]] | Potential student | [[https://github.com/dicook][Di Cook]], Antony Unwin | R |
-| [[Implementing biodiversity data checks for the bdchecks package]] | need students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | 
-| [[Add Subsampling to Aster Models]] | needs students | Charles J. Geyer and Ruth G. Shaw | C |
-| [[MoMA: Modern Multivariate Analysis in R]] | Potential student | Michael Weylandt, Genevera Allen | Rcpp / Shiny |
-| [[Parallel Coordinate Plots in ggplot2]] | needs student | Heike Hofmann, [[https://github.com/dicook][Di Cook]] |  |
-| [[tCNN a deep learning R package]] | potential students found | Jun Chen and Li Chen | python & R |
-| [[mlr3viz: Visualization Extension for machine learning package mlr3]] | potential students | Bernd Bischl and Lars Kotthoff | |
-| [[ cpVis: Interactive visualization for change point exploration and labeling]] | potential Student found | Alex Gibberd and Benjamin Bach | JavaScript/D3|
-
-
-
+| Proposal                           | Status | Mentors | Non-R languages? |
+|------------------------------------+--------+---------+------------------|
+| [[file:MENTORS-COPY-THIS-TEMPLATE.md]] |        |         |                  |
+| [[file:New-MCMC-Algo.md][MCMC for ecological forecasting]]    |        |         |                  |
 
 
 Project ideas have a 'Status' column which describes the current
