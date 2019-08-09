@@ -8,6 +8,7 @@ Test and post a link to your solution on the proposal's wiki page.
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
 | [[New-MCMC-Algo][MCMC for ecological forecasting]] | Need student | TD Hocking, J Mihaljevic | C/C++            |
+| [[file:rtracklayer-improvements.md][rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 
 
 Project ideas have a 'Status' column which describes the current
