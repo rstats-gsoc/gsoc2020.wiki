@@ -12,6 +12,8 @@ regions on track hubs.
   bedToBigBed command line program for creating bigBed files.
 - [rtracklayer](https://github.com/lawremi/rtracklayer) can
   create bigWig but not bigBed files.
+- [trackhub](https://daler.github.io/trackhub/) is a python module
+  for creating track hub meta-data files.
 
 ## Details of your coding project
 
