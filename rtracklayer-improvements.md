@@ -1,23 +1,41 @@
 ## Background
 
-R has many tools for genomic data analysis, but currently is lacking
-support for (1) generating UCSC track hub meta-data files, and (2)
-writing bigBed files, which are binary files for displaying genomic
-regions on track hubs.
+R is a popular tool for genomic data analysis, and the Bioconductor 
+project provides a unified, extensible platform for generating insights
+from genomic data. Computational biologists depend on visualization
+to make inferences across loosely coupled datasets and
+annotations, particularly through their coincidence on the genome.
+
+The UCSC Genome Browser is a popular tool for viewing data in the
+context of genomic annotations. UCSC enables users to share datasets
+through a repository known as a _track hub_. To optimize data retrieval,
+a track hub requires the data to be stored in binary form. UCSC also
+provides its own database of standard data and annotations, which are
+useful in local exploratory analyses.
+
+There is an opportunity to improve support in R for (1) generating 
+UCSC track hubs, (2) reading and writing the standard binary
+file format BigBed and (3) accessing the UCSC database.
 
 ## Related work
 
 - [PeakSegPipeline](https://github.com/tdhock/PeakSegPipeline) 
   has code for generating track hubs, and currently relies on the
-  bedToBigBed command line program for creating bigBed files.
-- [rtracklayer](https://github.com/lawremi/rtracklayer) can
-  create bigWig but not bigBed files.
+  `bedToBigBed` command line program for creating bigBed files. The
+  command line program scales poorly compared to in-memory approaches, 
+  and it is also unavailable for commercial use.
+- [rtracklayer](https://github.com/lawremi/rtracklayer) is a core
+  Bioconductor package for interacting with the UCSC Genome Browser 
+  and interoperating with standard genomic file formats. It does not
+  support track hubs and the BigBed format. Its mode of accessing
+  the UCSC database directly manipulates HTML forms,
+  instead of calling the newly introduced REST API.
 - [trackhub](https://daler.github.io/trackhub/) is a python module
   for creating track hub meta-data files.
 
 ## Details of your coding project
 
-The interested student will work on implementing two major features
+The interested student will implement at least two of the three proposed features
 for the rtracklayer package:
 
 ### track hub creation
@@ -49,12 +67,19 @@ format is useful for displaying genomic regions on UCSC track
 hubs. The student should implement a `BigBedFile` class with methods
 `import`, `export`, etc, similar to the existing
 [BigWigFile](https://github.com/lawremi/rtracklayer/blob/master/R/bigWig.R)
-class.
+class. This would involve implementing an R wrapper around the public domain
+C library for manipulating BigBed data.
+
+### Support for the new REST API
+
+The student will port the existing functionality in rtracklayer for
+retrieving data from the UCSC table browser so that it uses the new [REST API](http://genome.ucsc.edu/goldenPath/help/api.html) instead.
 
 ## Expected impact
 
-This project will provide R with functionality for creating track hub
-meta-data files, along with bigBed files.
+This project will provide R/Bioconductor with functionality for creating track hubs, 
+interoperating with bigBed files, and/or sustainably downloading data from 
+the UCSC database.
 
 ## Mentors
 
@@ -67,22 +92,20 @@ of the tests below.
   has code for generating track hubs, and currently relies on the
   bedToBigBed command line program for creating bigBed files.
 - [Micheal Lawrence](https://github.com/lawremi) <other.dev@gmail.com>
-  is a member of R-core, and is author of R package
-  [rtracklayer](https://github.com/lawremi/rtracklayer) which can
-  create bigWig but not bigBed files.
+  is a member of R-core and the author of R package
+  [rtracklayer](https://github.com/lawremi/rtracklayer), which will
+  be extended by these projects.
 
 ## Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-TODO: write several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
+- Write a test for the track hub export feature in the PeakSegPipeline package.
 
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
+- Identify some of the functions in the [Kent library](https://github.com/ucscGenomeBrowser/kent/tree/master/src/lib) that would need to be called to read and write BigBed files.
+
+- Use the restfulr package to retrieve the list of available UCSC genomes from their REST API.
 
 ## Solutions of tests
 
