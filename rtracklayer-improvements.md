@@ -91,7 +91,7 @@ of the tests below.
   [PeakSegPipeline](https://github.com/tdhock/PeakSegPipeline) which
   has code for generating track hubs, and currently relies on the
   bedToBigBed command line program for creating bigBed files.
-- [Micheal Lawrence](https://github.com/lawremi) <other.dev@gmail.com>
+- [Micheal Lawrence](https://github.com/lawremi) <michafla@gene.com>
   is a member of R-core and the author of R package
   [rtracklayer](https://github.com/lawremi/rtracklayer), which will
   be extended by these projects.
