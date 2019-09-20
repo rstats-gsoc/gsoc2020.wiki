@@ -7,10 +7,10 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                        | Status       | Mentors                  | Non-R languages? |
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
-| [[New-MCMC-Algo][MCMC for ecological forecasting]] | Need student | TD Hocking, J Mihaljevic | C/C++            |
+| [[MCMC for ecological forecasting]] | Need student | TD Hocking, J Mihaljevic | C/C++            |
 | [[Asymptotic complexity testing]] | Need student | TD Hocking |             |
-| [[file:rtracklayer-improvements][rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
-
+| [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
+| [[Constrained changepoint GUI]]        | Need student | TD Hocking, G Rigaill| C                |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
