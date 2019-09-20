@@ -1,6 +1,17 @@
 ## Background
 
-Change point detection (CPD) is the problem of finding abrupt changes in data when a property of the time series changes. In other words, a changepoint is a sample of dataset in time where the statistical properties before and after this time point differ. Change point detection in the machine learning field is applied in the segmentation, edge detection, event detection and anomaly detection concepts. One example is from the field of neuroscience, in which detecting neural spikes from noisy measurements of calcium imaging data is important (Figure 1). In these data, it is important to recognize abrupt “up” changes, which represent discrete spikes of neural activity.
+Change point detection (CPD) is the problem of finding abrupt changes
+in data when a property of the time series changes. In other words, a
+changepoint is a sample of dataset in time where the statistical
+properties before and after this time point differ. Change point
+detection in the machine learning field is applied in the
+segmentation, edge detection, event detection and anomaly detection
+concepts. One example is from the field of neuroscience, in which
+detecting neural spikes from noisy measurements of calcium imaging
+data is important (Figure 1). In these data, it is important to
+recognize abrupt “up” changes, which represent discrete spikes of
+neural activity.
+
 
 
 ## Related work
