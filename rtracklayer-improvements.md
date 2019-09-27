@@ -22,7 +22,8 @@ file format BigBed and (3) accessing the UCSC database.
 - [PeakSegPipeline](https://github.com/tdhock/PeakSegPipeline) 
   has code for generating track hubs, and currently relies on the
   `bedToBigBed` command line program for creating bigBed files. The
-  command line program scales poorly compared to in-memory approaches, 
+  command line program can not be portably installed on all supported R platforms (e.g. windows),
+  may be slower than an in-memory implementation because it has to read files from disk, 
   and it is also unavailable for commercial use.
 - [rtracklayer](https://github.com/lawremi/rtracklayer) is a core
   Bioconductor package for interacting with the UCSC Genome Browser 
