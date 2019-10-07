@@ -64,7 +64,7 @@ of the tests below.
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-- Easy: download the gfpop package, run the code in the [https://github.com/tdhock/gfpop/blob/master/vignettes/applications.Rnw](vignette), change the penalty parameter, and make a multi-panel ggplot that shows how the model changes as the penalty parameter is varied (one panel for each penalty parameter value).
+- Easy: download the gfpop package, run the code in the [vignette](https://github.com/tdhock/gfpop/blob/master/vignettes/applications.Rnw), change the penalty parameter, and make a multi-panel ggplot that shows how the model changes as the penalty parameter is varied (one panel for each penalty parameter value).
 - Medium: make a shiny app with an input that allows you to select the penalty parameter in that data set, and shows a ggplot of the data and model with that penalty parameter.
 - Hard: write a D3.js data visualization in which you can hover over one displayed item, and see it highlighted, along with other items.
 
