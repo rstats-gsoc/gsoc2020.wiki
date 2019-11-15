@@ -47,3 +47,4 @@ Ask some hard questions that will give you insight about how the students write 
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
