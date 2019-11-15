@@ -25,25 +25,16 @@ This project will provide a new package that will be useful for testing and impr
 
 ## Mentors
 
-MENTORS: fill in this part. each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor). Please provide contact info for each mentor, along with qualifications. 
-
-IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be required to do the three evaluations of the student during the summer. In previous years we have had issues with mentors who do not fill in evaluations, and when this happens R project is penalized (money is taken away). Therefore one mentor must take responsibility for doing the evaluations, and you must indicate that here, and your student must indicate that as well in the application. If it is not clear which mentor will be the EVALUATING mentor then your project will not be accepted. Example:
-
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the author of R packages X and Y.
+- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the author of several R packages and has written several research articles that empirically characterize the asymptotic complexity of algorithms.
 - Other Dev <other.dev@gmail.com> is an expert in machine learning, and has previous GSOC experience with NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
-
 
 ## Tests
 
 Students, please do one or more of the following tests before
 contacting the mentors above.
-
-MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
 
 - Easy: for several rpois simulated data set sizes N, use microbenchmark to compute computation times of PeakSegDP::cDPA (quadratic) versus PeakSegOptimal::PeakSegPDPA (log-linear), and plot them on a log-log scale as a function of N.
 - Medium: write a preliminary function for classifying log-linear versus quadratic timings.
@@ -52,3 +43,4 @@ Ask some hard questions that will give you insight about how the students write 
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
