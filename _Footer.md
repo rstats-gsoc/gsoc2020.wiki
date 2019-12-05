@@ -1,1 +1,0 @@
-* Meet Bhatnagar, [Test Solution](https://github.com/MeetDarkPow/GSOC-2020/blob/master/README.md), [GitHub Profile](https://github.com/MeetDarkPow).
