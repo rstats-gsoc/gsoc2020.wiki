@@ -66,13 +66,11 @@ Please list any schedule conflict that will interfere with you treating your pro
 
 ** Mentors
 
-Mentor names: 
+Evaluating mentor name and email: 
 
-Mentor emails: 
+Co-mentor name(s) and email(s): (at least one co-mentor required, who has to be from a different physical institution from the evaluating mentor)
 
 Have you been in touch with the mentors? When and how? 
-
-
 
 ** Coding Plan and Methods
 
