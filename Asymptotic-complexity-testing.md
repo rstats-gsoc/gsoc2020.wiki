@@ -29,7 +29,7 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the author of several R packages and has written several research articles that empirically characterize the asymptotic complexity of algorithms.
-- CO-MENTOR: Neeraj Dhanraj Bokde <neerajdhanraj@gmail.com> is the co-author of GuessCompx - A package for empirically estimating an algorithm's complexity.
+- CO-MENTOR: Neeraj Dhanraj Bokde <neerajdhanraj@gmail.com> is the co-author of GuessCompx - A package for empirically estimating an algorithm's complexity. <br>
 (edited by <https://github.com/Anirban166>)
 ## Tests
 
