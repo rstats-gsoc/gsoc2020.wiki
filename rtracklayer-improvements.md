@@ -102,11 +102,11 @@ of the tests below.
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-- Write a test for the track hub export feature in the PeakSegPipeline package.
+- Write a test for the track hub export feature (create_track_hub function) in the PeakSegPipeline package.
 
-- Identify some of the functions in the [Kent library](https://github.com/ucscGenomeBrowser/kent/tree/master/src/lib) that would need to be called to read and write BigBed files.
+- Identify some of the functions in the [Kent library](https://github.com/ucscGenomeBrowser/kent/tree/master/src/lib) that would need to be called to read and write BigBed files. Explain (possibly with pseudocode that mentions those functions) how you plan to implement the read/write features.
 
-- Use the restfulr package to retrieve the list of available UCSC genomes from their REST API.
+- Use the restfulr package to retrieve the list of available UCSC genomes from their REST API. Provide a link to a web page with your R code and results/output (possibly using Rmd/Rpubs, http://rpubs.com/).
 
 ## Solutions of tests
 
