@@ -125,7 +125,7 @@ data science, visualization, statistics, graphics, machine learning
 
 ** ideas list
 
-https://github.com/rstats-gsoc/gsoc2019/wiki/table-of-proposed-coding-projects
+https://github.com/rstats-gsoc/gsoc2020/wiki/table-of-proposed-coding-projects
 
 ** Short description
 
@@ -153,7 +153,7 @@ R has its own LaTeX-like documentation format, which is used to supply comprehen
 ** Application instructions
 
 - 1. look for a project that needs a student on
-https://github.com/rstats-gsoc/gsoc2019/wiki/table-of-proposed-coding-projects
+https://github.com/rstats-gsoc/gsoc2020/wiki/table-of-proposed-coding-projects
 - 2. Each project should have "tests" students can complete to demonstrate
 relevant skills. After completing at least one test, please post your
 test results to a github repo, and add a link to your test results on
@@ -176,7 +176,7 @@ bioinformatics.
 
 ** Mailing list 
 
-https://github.com/rstats-gsoc/gsoc2019/wiki
+https://github.com/rstats-gsoc/gsoc2020/wiki
 
 ** General email
 
