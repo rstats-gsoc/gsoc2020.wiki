@@ -24,6 +24,8 @@ they are usually looking for students to help writing code, tests, and
 documentation for new or existing packages. One example from 2018
 is Alex Drouin, who volunteered to mentor the successful Max Margin Interval Tree project, which implemented a machine learning model proposed in 2017 and originally coded in Python.
 
+Finally we require each student/project to designate an "EVALUATING MENTOR" which will be held responsible for submitting the monthly student evals. Evaluating mentors who fail to submit evals will be penalized (e.g. not be allowed to mentor in future editions of R-GSOC).
+
 ** How will you help your students stay on schedule to complete their projects?
 
 We require that students provide a detailed timeline in their project
