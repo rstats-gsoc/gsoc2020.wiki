@@ -70,13 +70,7 @@ Yes
 
 ** For each year you have participated, provide counts of successful and total students.
 
-Historically we have had very few failures. For example in 2011 we
-failed 1/14 students and in 2012 we failed 1/16 students. However
-since 2013 we have instituted a policy of at least two mentors per
-student, and we have seen the failure rate drop to zero, even though
-there are more students than ever (24 in 2015, 22 in 2016).
-In 2017-2019 we had to fail a few students who decided to do 
-full time jobs or summer course loads instead of GSOC.
+Historically we have had very few failures. For example in 2011 we failed 1/14 students and in 2012 we failed 1/16 students. In 2013-2016 we instituted a policy of at least two mentors per student, and we saw the failure rate drop to zero, even though there were more students than ever (24 in 2015, 22 in 2016). In 2017-2019 we had to fail a few students who decided to do full time jobs or summer course loads instead of GSOC.
 
 ** What year was your project started? 
 
