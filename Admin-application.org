@@ -87,8 +87,7 @@ and the R Foundation is a not-for-profit organization working in the
 public interest. It has been founded by the members of the R
 Development Core Team in order to
 
-1. Provide support for the R project and other innovations in statistical
-computing.
+1. Provide support for the R project and other innovations in statistical computing.
 
 2. Provide a reference point for interacting with the R development community.
 
