@@ -58,6 +58,7 @@ Another example is Qin Wenfeng who coded re2r in GSOC2016,
 and is now the primary maintainer of https://rweekly.org/
 Another example is Marlin Na who coded the TnT interactive genome browser R package in GSOC2017, 
 and proposed a new project about symbolic computation for GSOC2018. 
+Finally, Vivek Kumar was a student in GSOC2018 and is now an admin/mentor for GCI2019.
 
 ** Has your org been accepted as a mentoring org in Google Summer of Code before? 
 
