@@ -1,0 +1,260 @@
+R Code Optimizer
+================
+
+## Background
+
+<!-- Explain the motivation for your coding project. What problem would it solve? -->
+
+A brief search on the web suffices to notice that R is slow compared to
+other popular programming languages. *“The R interpreter is not fast and
+execution of large amounts of R code can be unacceptably slow”* \[1\].
+The main reason for this is because *“R was purposely designed to make
+data analysis and statistics easier for you to do. It was not designed
+to make life easier for your computer”* \[2\]. Currently the most widely
+used R interpreter is [GNU-R](https://cran.r-project.org/), although
+there are several implementations of R interpreters that attempt to
+improve execution speed \[3–8\], *“switching interpreters is something
+to consider carefully”* \[9\].
+
+*“Beyond performance limitations due to design and implementation, it
+has to be said that a lot of R code is slow simply because it’s poorly
+written. Few R users have any formal training in programming or software
+development … This means that it’s relatively easy to make most R code
+much faster”* \[2\].
+
+*“It is important to pursue efficiency issues, and in particular,
+speed”* \[10\]. *“A good deal of work is going into making R more
+efficient. Much of this work consists of reimplementing interpreted R
+code”* \[1\].
+
+Thanks to the GSoC program, last year, the student Juan Cruz Rodriguez developed the R `rco` package. The `rco` package analyzes R code and, automatically, applies different **optimization strategies* that return an R code that **runs faster**.
+
+## Related work
+
+<!-- What other R packages with similar functionality already exist? Why aren't they good enough? -->
+
+To the best of our knowledge, apart from `rco`, the only existing tool to automatically
+optimize R code is the [`compiler`
+library](https://stat.ethz.ch/R-manual/R-devel/library/compiler/html/00Index.html).
+The high impact of such library was demonstrated as it was added to
+GNU-R since version *2.13.0*. Although the `compiler` library manages,
+in certain cases, to improve the execution time of the R code, its main
+objective is to [compile expressions into byte
+code](https://stat.ethz.ch/R-manual/R-devel/library/compiler/html/compile.html).
+Since the main goal of the `compiler` package is not optimization, it is
+that, as we show in the [optimization strategies](#opt_strategies)
+section, this library leaves aside several optimization strategies
+commonly [known by the
+community](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html)
+\[11\]. In addition to this, as the result of applying the functions of
+the `compiler` library is byte code, it does not allow the user to
+easily understand which modifications make their code more efficient.
+
+Other types of related work include blog posts, web pages, and books
+that provide tips and guides to follow in order to omptimize R code
+\[2,9,12–16\]. Although intuitive and easy to apply strategies are found
+in these texts, none of them provide an automatic way of optimizing the
+code.
+
+Automatic code optimization strategies were firstly implemented for
+compiled languages, the best known example being the [GNU Compiler
+Collection](https://gcc.gnu.org/) (gcc; formerly called GNU C Compiler).
+This C code compiler was initially developed more than 30 years ago and
+implements more than [100 different code optimization
+techniques](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html).
+While it is known that R is interpreted and therefore certain
+optimization techniques for compiled code cannot be implemented, many of
+these ideas can be applied to interpreted languages. As a precedent of
+interpreted languages that have tools for code optimization are the case
+of [PMD](https://pmd.github.io/) for Java, or
+[Vulture](https://github.com/jendrikseipp/vulture) and
+[PyCC](https://github.com/kevinconway/pycc) for Python.
+
+## Details of your coding project
+
+<!-- What exactly do you want your student to code in the 3-month deadline? What functions? What do they do? Docs? Tests? Vignettes? -->
+
+Common optimization strategies:
+
+  - [Jump threading](http://rpubs.com/IACCancu/462499)
+  - [Inline expansion](http://rpubs.com/IACCancu/462500)
+
+R-specific optimization strategies:
+
+  - [Data frame single value
+    extraction](http://rpubs.com/IACCancu/462501)
+  - [Data frame single column
+    extraction](http://rpubs.com/IACCancu/462502)
+
+The tasks to be carried out during the present summer of code project
+will be:
+
+  - Study several code optimization strategies. Evaluate the
+    **complexity of implementing** them in R, and their **efficiency
+    gains** (mainly speed).
+  - Rank the optimization strategies based on *efficiency gain* against
+    *complexity*.
+  - Analyze methods for R code parsing, e.g., the one used by the
+    `compiler` package. Select an appropriate parsing method to use.
+  - Analyze alternatives of how to model R code (functions, chunks),
+    e.g., the one used by the `compiler` package, executions trees, etc.
+    Select an appropriate alternative to use.
+  - Create a GNU-R package (tests, docs, etc.) that contains the top
+    ranked optimization strategies. The package will be designed in a
+    way that results extensible, so that it serves as the basis to
+    continue collaboratively adding new optimization
+strategies.
+
+## Expected impact
+
+<!-- Mentors, please explain how this project will produce a useful package for the R community. -->
+
+  - Since the output of the package functions will be R code, it is
+    expected to be used to teach/learn efficient coding practices.
+  - The most ambitious impact of this project would be to replicate the
+    success generated by the `compiler` package. Even more, a pipeline
+    of `R Code Optimizer %>% compiler` would generate great results.
+    While this expectation sounds ambitious, by checking the correctness
+    of the implementation of each optimization strategy then this
+    objective would be a
+reality.
+
+## Mentors
+
+<!-- Students, please contact mentors below after completing at least one of the tests below. -->
+
+Students, please contact mentors below after completing at least one
+of the tests below.
+
+1.  EVALUATING MENTOR:  [Dr. Juan Cruz Rodriguez](http://jcrodriguez.rbind.io/) -
+2.  
+
+## Tests
+
+Students, please do one or more of the following tests before
+contacting the mentors above.
+
+- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
+- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
+- Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
+
+## Solutions of tests
+
+Students, please post a link to your test results here.
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+
+## References
+
+<div id="refs" class="references">
+
+<div id="ref-ihaka2010r">
+
+\[1\] R. Ihaka, R: Lessons learned, directions for the future, in: Joint
+Statistical Meetings, The Authors, 2010.
+<https://www.stat.auckland.ac.nz/~ihaka/downloads/JSM-2010.pdf>.
+
+</div>
+
+<div id="ref-wickham2014advanced">
+
+\[2\] H. Wickham, Advanced r, Chapman; Hall/CRC, 2014.
+<http://adv-r.had.co.nz/>.
+
+</div>
+
+<div id="ref-mran">
+
+\[3\] Microsoft r open, 2018. <https://mran.microsoft.com/open>.
+
+</div>
+
+<div id="ref-pqr">
+
+\[4\] PqR - a pretty quick version of r, 2018.
+<http://www.pqr-project.org/>.
+
+</div>
+
+<div id="ref-renjin">
+
+\[5\] Renjin, 2018. <http://www.renjin.org/>.
+
+</div>
+
+<div id="ref-fastr">
+
+\[6\] FastR, 2018. <https://github.com/oracle/fastr>.
+
+</div>
+
+<div id="ref-riposte">
+
+\[7\] Riposte, a fast interpreter and jit for r, 2015.
+<https://github.com/jtalbot/riposte/tree/library>.
+
+</div>
+
+<div id="ref-rho">
+
+\[8\] Rho, 2017. <https://github.com/rho-devel/rho>.
+
+</div>
+
+<div id="ref-gillespie2016efficient">
+
+\[9\] C. Gillespie, R. Lovelace, Efficient r programming, O’Reilly
+Media, Incorporated, 2016. <https://csgillespie.github.io/efficientR/>.
+
+</div>
+
+<div id="ref-ihaka1998r">
+
+\[10\] R. Ihaka, R: Past and future history, Computing Science and
+Statistics. 392396 (1998).
+<https://www.stat.auckland.ac.nz/~ihaka/downloads/Interface98.pdf>.
+
+</div>
+
+<div id="ref-cooper2011engineering">
+
+\[11\] K. Cooper, L. Torczon, Engineering a compiler, Elsevier, 2011.
+<https://www.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-088478-0>.
+
+</div>
+
+<div id="ref-burns2012r">
+
+\[12\] P. Burns, The r inferno, 2011.
+<https://www.burns-stat.com/pages/Tutor/R_inferno.pdf>.
+
+</div>
+
+<div id="ref-fast_r_code">
+
+\[13\] Fast r code, n.d. <http://www.dartistics.com/fast-r-code.html>.
+
+</div>
+
+<div id="ref-strategies_to_speedup_r_code">
+
+\[14\] Strategies to speedup r code, 2016.
+<https://datascienceplus.com/strategies-to-speedup-r-code/>.
+
+</div>
+
+<div id="ref-faster">
+
+\[15\] FasteR\! HigheR\! StrongeR\! - a guide to speeding up r code for
+busy people, 2013.
+<http://www.noamross.net/blog/2013/4/25/faster-talk.html>.
+
+</div>
+
+<div id="ref-making_r_code_faster">
+
+\[16\] Making r code faster : A case study, 2017.
+<https://robinsones.github.io/Making-R-Code-Faster-A-Case-Study/>.
+
+</div>
+
+</div>
