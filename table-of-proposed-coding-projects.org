@@ -8,9 +8,10 @@ Test and post a link to your solution on the proposal's wiki page.
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
 | [[MCMC for ecological forecasting]] | Need student | TD Hocking, J Mihaljevic | C/C++            |
-| [[Asymptotic complexity testing]] | Need student | TD Hocking |             |
+| [[Asymptotic complexity testing]]   | Need student | TD Hocking               |                  |
 | [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
-| [[Constrained changepoint GUI]]        | Need student | TD Hocking, G Rigaill| JavaScript                |
+| [[Constrained changepoint GUI]]     | Need student | TD Hocking, G Rigaill    | JavaScript       |
+| [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
