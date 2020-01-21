@@ -27,14 +27,24 @@ speed”* \[10\]. *“A good deal of work is going into making R more
 efficient. Much of this work consists of reimplementing interpreted R
 code”* \[1\].
 
-Thanks to the GSoC program, last year, the student Juan Cruz Rodriguez developed the R `rco` package. The `rco` package analyzes R code and, automatically, applies different **optimization strategies* that return an R code that **runs faster**.
+Thanks to the GSoC program, last year, the student [Juan Cruz
+Rodriguez](https://jcrodriguez.rbind.io/) developed the [`rco` R
+package](https://jcrodriguez1989.github.io/rco/). This package analyzes
+R code and, automatically, applies different **optimization strategies**
+that return an R code that **runs faster**. Although seven automatic
+code optimization strategies were developed in `rco` during this past
+GSoC project, dozens of others remain to be developed. That is why in
+this new edition of GSoC, it is proposed to continue working on the
+`rco` package, the main tasks will be the development of new
+optimization strategies, improve its usability and fix
+bugs.
 
 ## Related work
 
 <!-- What other R packages with similar functionality already exist? Why aren't they good enough? -->
 
-To the best of our knowledge, apart from `rco`, the only existing tool to automatically
-optimize R code is the [`compiler`
+To the best of our knowledge, apart from `rco`, the only existing tool
+to automatically optimize R code is the [`compiler`
 library](https://stat.ethz.ch/R-manual/R-devel/library/compiler/html/00Index.html).
 The high impact of such library was demonstrated as it was added to
 GNU-R since version *2.13.0*. Although the `compiler` library manages,
@@ -68,11 +78,27 @@ these ideas can be applied to interpreted languages. As a precedent of
 interpreted languages that have tools for code optimization are the case
 of [PMD](https://pmd.github.io/) for Java, or
 [Vulture](https://github.com/jendrikseipp/vulture) and
-[PyCC](https://github.com/kevinconway/pycc) for Python.
+[PyCC](https://github.com/kevinconway/pycc) for
+Python.
 
 ## Details of your coding project
 
 <!-- What exactly do you want your student to code in the 3-month deadline? What functions? What do they do? Docs? Tests? Vignettes? -->
+
+The tasks to be carried out during the present summer of code project
+will be:
+
+### Development of new optimization strategies
+
+  - Study several code optimization strategies. Evaluate the
+    **complexity of implementing** them in R, and their **efficiency
+    gains** (mainly speed).
+  - Rank the optimization strategies based on *efficiency gain* against
+    *complexity*.
+  - Develop (tests, document, etc.), at least, five of these
+    optimization strategies.
+
+#### Examples of such optimizations strategies are:
 
 Common optimization strategies:
 
@@ -86,24 +112,14 @@ R-specific optimization strategies:
   - [Data frame single column
     extraction](http://rpubs.com/IACCancu/462502)
 
-The tasks to be carried out during the present summer of code project
-will be:
+### Improve usability and fix bugs
 
-  - Study several code optimization strategies. Evaluate the
-    **complexity of implementing** them in R, and their **efficiency
-    gains** (mainly speed).
-  - Rank the optimization strategies based on *efficiency gain* against
-    *complexity*.
-  - Analyze methods for R code parsing, e.g., the one used by the
-    `compiler` package. Select an appropriate parsing method to use.
-  - Analyze alternatives of how to model R code (functions, chunks),
-    e.g., the one used by the `compiler` package, executions trees, etc.
-    Select an appropriate alternative to use.
-  - Create a GNU-R package (tests, docs, etc.) that contains the top
-    ranked optimization strategies. The package will be designed in a
-    way that results extensible, so that it serves as the basis to
-    continue collaboratively adding new optimization
-strategies.
+As can be seen at the [GitHub page of
+`rco`](https://github.com/jcrodriguez1989/rco/), there are plenty of
+issues and pull requests to work on in order to improve the package’s
+usability. The student will have to review all these topics and decide
+which one deserves working on, which will be discussed with
+mentors.
 
 ## Expected impact
 
@@ -123,25 +139,43 @@ reality.
 
 <!-- Students, please contact mentors below after completing at least one of the tests below. -->
 
-Students, please contact mentors below after completing at least one
-of the tests below.
+Students, please contact mentors below after completing at least one of
+the tests below.
 
-1.  EVALUATING MENTOR:  [Dr. Juan Cruz Rodriguez](http://jcrodriguez.rbind.io/) -
+1.  EVALUATING MENTOR: [Dr. Juan Cruz
+    Rodriguez](http://jcrodriguez.rbind.io/) - was the creator of the
+    `rco` package during [the GSoC 2019
+    project](https://summerofcode.withgoogle.com/archive/2019/projects/6300906386096128/).
+    He has a high knowledge of high-performance computing, optimizing
+    compilers, low-level programming, etc. He has been working with the
+    R language for more than six years, and he has several R packages
+    developed, with some of them published on
+    [Bioconductor](https://bioconductor.org/packages/MIGSA/) and
+    [CRAN](https://CRAN.R-project.org/package=rflights). He has been a
+    Google Code-in 2019 mentor.
+
 2.  
-
 ## Tests
 
-Students, please do one or more of the following tests before
-contacting the mentors above.
+Students, please do one or more of the following tests before contacting
+the mentors above.
 
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
+  - Easy: something that any useR should be able to do, e.g. download
+    some existing package listed in the Related Work, and run it on some
+    example data.
+  - Medium: something a bit more complicated. You can encourage students
+    to write a script or some functions that show their R coding
+    abilities.
+  - Hard: Can the student write a package with Rd files, tests, and
+    vignettes? If your package interfaces with non-R code, can the
+    student write in that other language?
 
 ## Solutions of tests
 
 Students, please post a link to your test results here.
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+
+  - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
+    RESULTS.
 
 ## References
 
