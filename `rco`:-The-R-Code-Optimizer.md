@@ -1,4 +1,4 @@
-R Code Optimizer
+`rco`: The R Code Optimizer
 ================
 
 ## Background
@@ -52,9 +52,8 @@ in certain cases, to improve the execution time of the R code, its main
 objective is to [compile expressions into byte
 code](https://stat.ethz.ch/R-manual/R-devel/library/compiler/html/compile.html).
 Since the main goal of the `compiler` package is not optimization, it is
-that, as we show in the [optimization strategies](#opt_strategies)
-section, this library leaves aside several optimization strategies
-commonly [known by the
+that this library leaves aside several optimization strategies commonly
+[known by the
 community](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html)
 \[11\]. In addition to this, as the result of applying the functions of
 the `compiler` library is byte code, it does not allow the user to
@@ -146,7 +145,7 @@ the tests below.
     Rodriguez](http://jcrodriguez.rbind.io/) - was the creator of the
     `rco` package during [the GSoC 2019
     project](https://summerofcode.withgoogle.com/archive/2019/projects/6300906386096128/).
-    He has a high knowledge of high-performance computing, optimizing
+    He has a great knowledge of high-performance computing, optimizing
     compilers, low-level programming, etc. He has been working with the
     R language for more than six years, and he has several R packages
     developed, with some of them published on
@@ -160,15 +159,22 @@ the tests below.
 Students, please do one or more of the following tests before contacting
 the mentors above.
 
-  - Easy: something that any useR should be able to do, e.g. download
-    some existing package listed in the Related Work, and run it on some
-    example data.
-  - Medium: something a bit more complicated. You can encourage students
-    to write a script or some functions that show their R coding
-    abilities.
-  - Hard: Can the student write a package with Rd files, tests, and
-    vignettes? If your package interfaces with non-R code, can the
-    student write in that other language?
+Solutions must be submited via a pull request to the `rco` GitHub
+repository.
+
+  - Easy: write a chunk of code that would result automatically
+    optimized by applying the `rco::optimize_files` function, and
+    compare its execution time (with `microbenchmark::microbenchmark`)
+    against the non-optimized code. This should be submited as a
+    vignette named “rco-optimization-example-by-STUDENT.Rmd”.
+  - Medium: [develop the
+    code](https://jcrodriguez1989.github.io/rco/articles/contributing-an-optimizer.html#writing-the-code)
+    of one optimization strategy, it can be one present at [the previous
+    section](#examples-of-such-optimizations-strategies-are:).
+  - Hard: [fully develop (code, tests &
+    vignette)](https://jcrodriguez1989.github.io/rco/articles/contributing-an-optimizer.html)
+    of one optimization strategy, it can be one present at [the previous
+    section](#examples-of-such-optimizations-strategies-are:).
 
 ## Solutions of tests
 
