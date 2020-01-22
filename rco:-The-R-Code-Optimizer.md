@@ -180,7 +180,7 @@ repository.
 
 Students, please post a link to your test results here.
 
-  - Rahul Saxena [Github Profile](https://github.com/hinduBale) [Test Result](https://hindubale.github.io/rco_test/easy_test)
+  - Rahul Saxena [Github Profile](https://github.com/hinduBale) [Easy Test](https://hindubale.github.io/rco_test/easy_test)
 
 ## References
 
