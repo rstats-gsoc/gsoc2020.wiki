@@ -50,3 +50,5 @@ Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Explorer, past me
 
 
 # Solutions of tests
+
+Students, please post a link to your test results here.
