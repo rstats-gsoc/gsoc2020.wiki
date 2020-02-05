@@ -1,12 +1,9 @@
 # Background
 
 The R language boasts of a very active, diverse and large global community that is the central hub of its
-ecosystem. Many aspects of the R ecosystem are continuously expanding in popularity, while some others may not be.
-For example, it may be that there is a rise in the popularity of Twitter, or the RStudio Community website
-for #rstats users over StackOverflow for asking and answering #rstats questions. No one knows yet. But some
-data analysis has shown a continuous drop in the Page Views of #rstats questions on StackOverflow.
+ecosystem. While many aspects of the R ecosystem are continuously expanding in popularity, the R language might have faced biases in language rankings from a more comprehensive perspective. A data-driven exploration of the R ecosystem would be helpful to allow users and onlookers accurately judge trends by themselves.
 
-As more sub-communities and diverse members are added to the community, and newer tools are developed, it seems 
+As more sub-communities and diverse members are added to the R community, and newer tools are developed, it seems 
 important to monitor several important developments around the R ecosystem in a data-driven manner.
 Some of these developments are around the kind of packages that are most frequently downloaded from CRAN over the 
 years. Another development is around the trending R topics of interest on Twitter for #rstats users. 
