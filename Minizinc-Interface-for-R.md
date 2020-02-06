@@ -27,8 +27,9 @@ IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be required to d
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning, and has previous GSOC experience with NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+- EVALUATING MENTOR: Hans W. Borchers <hwborchers@gmail.com> is the author of some packages
+  on CRAN and the maintainer of the Optimization and Numerical Mathematics task views.
+- CO-MENTOR: tbd
 
 
 ## Tests
