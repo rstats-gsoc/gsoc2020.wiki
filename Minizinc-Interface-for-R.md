@@ -24,11 +24,10 @@ MENTORS: fill in this part. each project needs 2 mentors. One should be an exper
 
 IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be required to do the three evaluations of the student during the summer. In previous years we have had issues with mentors who do not fill in evaluations, and when this happens R project is penalized (money is taken away), although students are not penalized (students are passed by default if no mentor eval is submitted). Therefore one mentor must take responsibility for doing the evaluations, and you must indicate that here, and your student must indicate that as well in the application. If it is not clear which mentor will be the EVALUATING mentor then your project will not be accepted. Example:
 
-Students, please contact mentors below after completing at least one
-of the tests below.
+Students, please contact mentors below after completing at least one of the tests below.
 
-- EVALUATING MENTOR: Hans W. Borchers <hwborchers@gmail.com> is the author of some packages
-  on CRAN and the maintainer of the Optimization and Numerical Mathematics task views.
+- MENTOR: Hans W. Borchers <hwborchers@gmail.com> is the author of some packages on CRAN
+  and R-Forge and the maintainer of the Optimization and Numerical Mathematics task views.
 - CO-MENTOR: tbd
 
 
