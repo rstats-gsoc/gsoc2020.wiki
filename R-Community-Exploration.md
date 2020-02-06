@@ -20,10 +20,10 @@ render these information via interactive visualization and data-widgets. However
 1. CRAN Exploration - Develop R scripts that extract CRAN logs and R package metadata, tidy and analyze the data, store them and produce visualizations. Track information like: total number of packages on CRAN, daily downloads, monthly downloads, yearly downloads, most depended-upon packages, top 50 downloaded packages in a time span, popular package keywords, popular package authors, most active authors (based on package update frequency), etc
 Some Visualizations: Frequency of Updated R Package daily/monthly, Frequency of New R Packages daily/monthly, wordcloud of package keywords, etc
 
-2. Twitter exploration
+2. Twitter exploration via Twitter API 
 
 
-3. GitHub Exploration
+3. GitHub Exploration via the GitHub API
 
 
 # Expected impact
