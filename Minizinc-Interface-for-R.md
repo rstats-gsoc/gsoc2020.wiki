@@ -27,7 +27,7 @@ IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be required to d
 Students, please contact mentors below after completing at least one of the tests below.
 
 - MENTOR: Hans W. Borchers <hwborchers@gmail.com> is the author of some packages on CRAN
-  and R-Forge and the maintainer of the Optimization and Numerical Mathematics task views.
+  and the maintainer of the Optimization and Numerical Mathematics task views.
 - CO-MENTOR: tbd
 
 
