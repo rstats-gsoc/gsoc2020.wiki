@@ -13,6 +13,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Constrained changepoint GUI]]     | Need student | TD Hocking, G Rigaill    | JavaScript       |
 | [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
 | [[Minizinc Interface for R]]        | Need student | HW Borchers              | Python, C        |
+| [[R Community Exploration]]         | Need student | Ben Ubah, Rick Pack      |                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
