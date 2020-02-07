@@ -18,7 +18,7 @@ render these information via interactive visualization and data-widgets. However
 # Details of your coding project
 
 1. CRAN Exploration - Develop R scripts that extract CRAN logs and R package metadata, tidy and analyze the data, store them and produce visualizations. Track information like: total number of packages on CRAN, daily downloads, monthly downloads, yearly downloads, most depended-upon packages, top 50 downloaded packages in a time span, popular package keywords, popular package authors, most active authors (based on package update frequency), etc
-Some Visualizations: Frequency of R Packages (monthly/yearly), Frequency of New R Packages (monthly/yearly), word-cloud of package keywords, etc. Could package authors see a network of dependencies around their packages, and possibly see which packages get affected if their package is removed from CRAN?
+Some Visualizations: Frequency of Updated R Packages (monthly/yearly), Frequency of New R Packages (monthly/yearly), word-cloud of package keywords, etc. Could package authors see a network of dependencies around their packages, and possibly see which packages get affected if their package is removed from CRAN?
 
 2. Twitter exploration of #rstats tweets via Twitter API based on `rtweet` R package.
   
