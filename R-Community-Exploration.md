@@ -36,7 +36,7 @@ if they have insights on what R users are more interested in over time as things
 Players like the R Foundation, R Consortium, organizations that build their portfolio around R services could be better 
 informed on key areas of most interest to R users.
 
-Almost every user or organization interested in the R language would most likely be interested to understand the popularity of the R language over time. The same could be applicable to R Foundation sponsors and R Consortium members. This project hopes to build the framework for monitoring the popularity of R from several views by tracking CRAN activity, global R events, R user group growth, Twitter, StackOverflow, etc
+Almost every user or organization interested in the R language would most likely be interested to understand the popularity of the R language over time and take decisions based on the decline or rise in popularity of the language. The same could be applicable to R Foundation sponsors and R Consortium members. This project hopes to build the framework for monitoring the popularity of R from several views by tracking CRAN activity, global R events, R user group growth, Twitter, StackOverflow, and several others.
 
 
 # Mentors
