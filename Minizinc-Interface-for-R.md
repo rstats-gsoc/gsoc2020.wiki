@@ -9,18 +9,16 @@ Typical problem classes that can be solved with MiniZinc and its modeling langua
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+*(What other R packages with similar functionality already exist? Why aren't they good enough?)*
 
 ## Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+*(What exactly do you want your student to code in the 3-month deadline?)*
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+*(Mentors, please explain how this project will produce a useful package
+for the R community.)*
 
 ## Mentors
 
@@ -53,6 +51,4 @@ for the R community.
 
 *(Students, please post a link to your test results here.)*
 
-    STUDENT NAME   | LINK TO GITHUB PROFILE   | LINK TO TEST RESULTS.
-    ---------------+--------------------------+---------------------
-
+STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS
