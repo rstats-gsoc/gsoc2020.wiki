@@ -1,7 +1,11 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+(*Explain the motivation for your coding project. What problem would it solve?*)
+
+[MiniZinc](https://www.minizinc.org/) is a free and open-source constraint modeling language. Constraint satisfaction and discrete optimization problems can be formulated in a high-level modeling language. Models are compiled into an intermediate representation  that is understood by a wide range of solvers.
+MiniZinc itself provides several solvers, for instance GeoCode.
+
+Typical problem classes that can be solved with MiniZinc and its modeling language are 
 
 ## Related work
 
