@@ -1,6 +1,6 @@
 # Background
 
-The R language boasts of a very active, diverse and large global community that is the central hub of its
+The R language boasts of a very large, active, and diverse global community that is the central hub of its
 ecosystem. While many aspects of the R ecosystem are continuously expanding in popularity, the R language might have faced biases in language rankings from a more comprehensive perspective. A data-driven exploration of the R ecosystem would be helpful to allow users and onlookers accurately judge trends by themselves.
 
 As more sub-communities and diverse members are added to the R community, and newer tools are developed, it seems 
