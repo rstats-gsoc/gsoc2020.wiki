@@ -34,13 +34,25 @@ for the R community.
 
 *(Students, please do one or more of the following tests before contacting the mentors above.)*
 
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
+- EASY:  
+  (a) Install MiniZinc on your computer and run some of the examples, for
+  example from the Handbook or the examples pages;  
+  (b) Study a bit of the MiniZinc modeling language and formulate and solve
+  an example of your own. How will the R input and output look like?
+- MEDIUM:  
+  (a) Install the Python package and run some of the examples; describe how 
+  this package interfaces MiniZinc with Python and returns its result;  
+  (b) Write an R function that processes the result of a MiniZinc solver and
+  and emulates the output of a typical R function;  
+  (c) Make a one-function R package that generates a MiniZink model for this
+  function and returns the prepared output to R.
+- HARD:  
+ 
 
 ## Solutions of tests
 
 *(Students, please post a link to your test results here.)*
 
-| STUDENT NAME | LINK TO GITHUB PROFILE | LINK TO TEST RESULTS. |
+| STUDENT NAME   | LINK TO GITHUB PROFILE   | LINK TO TEST RESULTS.   |
+| ---------------+--------------------------+-------------------------|
 
