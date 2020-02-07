@@ -53,6 +53,6 @@ for the R community.
 
 *(Students, please post a link to your test results here.)*
 
-| STUDENT NAME   | LINK TO GITHUB PROFILE   | LINK TO TEST RESULTS.   |
-| ---------------+--------------------------+-------------------------|
+    STUDENT NAME   | LINK TO GITHUB PROFILE   | LINK TO TEST RESULTS.
+    ---------------+--------------------------+---------------------
 
