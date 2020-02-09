@@ -21,9 +21,9 @@ The type of information the obmodeling project was created to analyze is as foll
 * Price pressure (Hendershot 2014; Cont 2014)
 * Trade imbalance (Cont 2014)
 
-Modeling these features is necessary for further downstream modeling and research, including methods as applied by the IEX to devise and maintain their [Crumbling Quote Signal](https://iextrading.com/docs/The%20Evolution%20of%20the%20Crumbling%20Quote%20Signal.pdf) or [this paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3517226) which analyzes the effects of dark trading regulations on the liquidity of the options market in Canada. A particularly insightful method was decomposing the effective spread into a realized spread and price impact component.
+Modeling these features is necessary for further downstream modeling and research, including methods as applied by the IEX to devise and maintain their [Crumbling Quote Signal](https://iextrading.com/docs/The%20Evolution%20of%20the%20Crumbling%20Quote%20Signal.pdf) or this paper which [analyzes the effects of dark trading regulations on the liquidity of the options market in Canada](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3517226). A particularly insightful method was decomposing the effective spread into a realized spread and price impact component.
 
-In summary, the student will be expected to extend any missing functionality in the obmodeling package as relates to the documented intentions of the project (more docs, testing, any missing functionality in the exostong functions?), and potentially replicate and generalize some of the methods included in the linked papers above. Any work that the student does will include documentation and testing.
+In summary, the student will be expected to extend any missing functionality in the obmodeling package as relates to the documented intentions of the project (more docs, testing, any missing functionality in the existong functions?), and potentially replicate and generalize some of the methods included in the linked papers above. Any work that the student does will include documentation and testing.
 
 **TODO: document more ideas and tasks.**
 
