@@ -44,8 +44,6 @@ of the tests below.
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-Students, please do one or more of the following tests before contacting the mentors above.
-
 "basic": clone the `obmodeling` repository and install the `obmodeling` package and its dependencies locally
 
 "intermediate": propose a patch via a pull request for any open issue on the `obmodeling` package, or for a new feature you think would be useful to have in `obmodeling`.
