@@ -24,20 +24,20 @@ There are some packages on CRAN for discrete optimization, see the subsection "C
 
 The PyPi package [minizinc](https://pypi.org/project/minizinc/) for "Access[ing] MiniZinc directly from Python" will serve as an example of how to integrate this software into another programming environment. A first and basic functionality will be to hand user-defined models over to MiniZinc and return the result as a string.
 
-Then, for special problem classes -- as the ones mentioned above -- R functions will be coded that generate (or resort to) parametrizable MiniZinc models, fill corresponding data files, call `minizinc` on the command line, and 'browse' the MiniZinc result for return values of the R function. Input checking has to be done on the R side before MiniZinc is involved.
+Then, for special problem classes -- as the ones mentioned above -- R functions will be coded that generate (or resort to) parametric MiniZinc models, fill corresponding data files, call `minizinc` on the command line, and 'browse' the MiniZinc result for return values of the R function. Input checking has to be done on the R side before MiniZinc is involved.
 
 A function call in R could look like (for the 0-1 knapsack problem)
 
     mzn_knapsack(no_items, profit, weight, lower = 0, upper = 1)
 
-and the result will be a list with the number of items selected and the total profit. Input checking means, e.g., that the profit and weight vectors have a length equal to the number of items, or that the lower and upper bounds an be satisfied.
+and the result will be a list with the number of items selected and the total profit. Input checking means, e.g., that the profit and weight vectors have a length equal to the number of items, or that the lower and upper bounds can be satisfied.
 
 It is obvious that some understanding of the MiniZinc algebraic modeling language is necessary for working on this project. On the other hand, the models required here do not appear to be too difficult. Many of the models needed can be derived from the MiniZinc handbook, tutorial, or from example pages on the Internet.
 
 This GSoC projects expects 15-20 problem types to be covered with R functions,
 including input checking and error handling, as well as R package documentation. A vignette will introduce to the package, to the problem areas, and to the underlying MiniZinc code (to enable the user to adapt to specific own problem variations).
 
-A requirement for installing this package will be that Minizinc has been installed. Either the `minizinc` command is available from the command line or has to provide an absolute path to the command. Command options will be possible to give through the R interface or a special option command. This has to be checked on the mayor operating systems.
+A requirement for installing this package will be that MiniZinc has been installed. Either the `minizinc` command is available from the command line or has to provide an absolute path to the command. Command options will be possible to give through the R interface or a special option command. This has to be checked on the mayor operating systems.
 
 ## Expected impact
 
