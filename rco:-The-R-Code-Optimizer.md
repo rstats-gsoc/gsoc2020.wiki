@@ -180,7 +180,7 @@ repository.
 
 Students, please post a link to your test results here.
 
-  - Rahul Saxena [Github Profile](https://github.com/hinduBale) [Easy Test](https://hindubale.github.io/rco_test/easy_test)
+  - Rahul Saxena &nbsp; [Github_Profile](https://github.com/hinduBale)  &nbsp; [Easy_Test](https://hindubale.github.io/rco_test/easy_test) &nbsp;  [Medium_Test](https://github.com/hinduBale/rco/blob/master/R/opt-column-selector.R)
 
 ## References
 
