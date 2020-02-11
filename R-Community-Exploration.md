@@ -52,3 +52,7 @@ Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Explorer, past me
 # Solutions of tests
 
 Students, please post a link to your test results here.
+
+Name: Akshit Achara
+The implementation can be found at : [Tests](https://github.com/acharaakshit/rcEXP)
+It would be great if I can get some feedback for this!
