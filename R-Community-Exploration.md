@@ -59,3 +59,5 @@ Name: Akshit Achara
 The implementation can be found at : [Tests](https://github.com/acharaakshit/rcEXP).
 
 It would be great if I can get some feedback for this!
+
+2) Name - Meet Bhatnagar, [Project_Results](https://github.com/MeetDarkPow/R-Community-Analysis.git).
