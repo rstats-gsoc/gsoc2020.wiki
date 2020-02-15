@@ -55,7 +55,7 @@ Interactivity is one of the important and most liked features of dashboard.demo.
 
 One of the most important tasks of this project is to develop a framework for comprehensive tests for a dashboard, as this is crucial for the production version. In order to identify bugs and failures, dashboard.demo will be tested with different datasets which vary in size, taxon, and data publisher. Bugs will be fixed and workarounds will be developed for failing features (omitted if unresolved), coupled with the development of appropriate unit testing. Integration tests for reactivity and shinytest for the UI will also be developed. Once a sufficient suite of tests will be implemented, different CI/CD strategies will be evaluated, in seeking a good balance between test sensitivity and test maintenance.
 
-Towards a CRAN release:
+### Towards a CRAN release:
 
 The `bddashboard` package will be submitted to rOpenSci for a software peer review, and a short manuscript for [JOSS](https://joss.theoj.org/) will be written. After its hopefully smooth acceptance, we will submit it to CRAN. The packages will be added to the bdverse family of packages and a new `bdverse` version will be pushed to CRAN.
 
