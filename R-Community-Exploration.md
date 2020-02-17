@@ -41,7 +41,7 @@ Almost every user or organization interested in the R language would most likely
 
 # Mentors
 
-Ben Ubah (ubah.ben22@gmail.com) is the primary maintainer of R Community Explorer, an R package author and has prior GSoC experience.
+Ben Ubah (ubah.ben22@gmail.com) is the primary maintainer of R Community Explorer, an R package author, GCI mentor and has prior GSoC experience.
 
 Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Explorer, past mentor for this project and a data scientist at LabCorp
 
