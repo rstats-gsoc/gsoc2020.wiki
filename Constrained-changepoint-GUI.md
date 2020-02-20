@@ -72,3 +72,4 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
   - Rohan Dudeja &nbsp; [Github_Profile](https://github.com/RohanDudeja)  &nbsp; [Solutions](https://github.com/RohanDudeja/guiTask)
+  - Julian Stanley &nbsp; [Github_Profile](https://github.com/julianstanley) &nbsp; [Solutions](https://github.com/julianstanley/gsoc2020_juliantest)
