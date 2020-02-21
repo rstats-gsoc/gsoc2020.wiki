@@ -52,12 +52,11 @@ Additional features include
 This project will produce a public web application which will be used by researchers in several different fields which involve sequence data analysis (e.g. neuroscience, medical monitoring, genomics). 
 
 ## Mentors
-ontact mentors below after completing at least one
+Contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is an author of gfpop and other packages for optimal changepoint detection.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning, and has previous GSOC experience with NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
-
+- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is an author of gfpop and other packages for optimal changepoint detection, and GSOC mentor since 2013.
+- Guillem Rigaill<guillem.rigaill@inrae.fr> is an expert in optimal changepoint algos.
 
 ## Tests
 
