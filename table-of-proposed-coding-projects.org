@@ -7,7 +7,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                        | Status       | Mentors                  | Non-R languages? |
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
-| [[MCMC for ecological forecasting]] | Need student | TD Hocking, J Mihaljevic | C/C++            |
+| [[MCMC for forensic science]] | Need student | TD Hocking, G Hampikian| C/C++            |
 | [[Asymptotic complexity testing]]   | Need student | TD Hocking               |                  |
 | [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | Need student | TD Hocking, G Rigaill    | JavaScript       |
