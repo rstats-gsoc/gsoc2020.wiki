@@ -55,9 +55,15 @@ It will also be possible to send in user-defined models as text (in the MiniZinc
 
 - CO-MENTOR: tbd.
 
+## MiniZinc Resources
+
+See [here]() for a list of links to MiniZinc resources like software, documentation, model examples, and related software.
+
 ## Tests
 
 *(Students, please do one or more of the following tests before contacting the mentors above.)*
+
+Requirements for this GSoC project are a good knowledge of R programming, hopefully some experience with algebraic modeling languages, and a strong interest in solving combinatorial optimization problems
 
 - EASY:  
   (a) Install MiniZinc on your computer and run some of the examples, for
@@ -74,7 +80,7 @@ It will also be possible to send in user-defined models as text (in the MiniZinc
   function and returns the prepared output to R, for example a linear integer 
   programming problem;  
   (b) Write a vignette entry for this function, including the MiniZinc code, 
-  and and describe some possible extensions.
+  and describe some possible extensions.
 
 ## Solutions of tests
 
