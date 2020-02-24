@@ -1,6 +1,6 @@
 ## Background
 
-The [highfrequency](https://github.com/jonathancornelissen/highfrequency) package is the go-to package for the analysis of intraday price data. The package was created as a merger of the packages _RTAQ_ and _realized_ in 2012. The package got a major rewrite last year but is in need of additional functionality that reflects the current development in financial econometrics and empirical finance.
+The [highfrequency](https://github.com/jonathancornelissen/highfrequency) package is the go-to package for the analysis of intraday price data. The package was created as a merger of the packages _RTAQ_ and _realized_ in 2012. The package underwent a major rewrite last year improving the process and stability of the package but is in need of additional functionality that reflects current developments in financial econometrics and empirical finance.
 
 ## Related work
 
@@ -12,6 +12,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
   * Some bug
 
 * Data 
+  * Euronext data support for facilitating research on European stock price determinants
   
 * Features 
 
