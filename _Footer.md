@@ -1,0 +1,1 @@
+1.  VISHESH TRIPATHI  [Github profile.](https://github.com/12VISHESH) [Tests.](https://github.com/12VISHESH/minizinc_tests)
