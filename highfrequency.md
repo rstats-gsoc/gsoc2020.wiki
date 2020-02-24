@@ -9,7 +9,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 ## Details of your coding project
 
 * Fixing bugs
-  * 
+  * Some bug
 
 * Data 
   
