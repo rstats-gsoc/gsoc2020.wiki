@@ -88,4 +88,5 @@ Requirements for this GSoC project are a good knowledge of R programming, hopefu
 
 STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS
 ...
+1.  VISHESH TRIPATHI  [Github profile.](https://github.com/12VISHESH) [Tests.](https://github.com/12VISHESH/minizinc_tests)
 
