@@ -8,6 +8,8 @@ There are 2 related packages, namely `orderbook` and `obAnalytics`. TODO: add so
 
 ## Details of your coding project
 
+Jeff spoke about the package at the R in Finance conference of 2017, presentation here - http://past.rinfinance.com/agenda/2017/talk/JeffreyMazar.html
+
 The type of information the obmodeling project was created to analyze is as follows:
 
 * Depth of the market at a given time
