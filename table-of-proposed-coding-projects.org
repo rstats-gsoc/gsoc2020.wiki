@@ -9,6 +9,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
 | [[MCMC for forensic science]] | Need student | TD Hocking, G Hampikian| C/C++            |
 | [[Asymptotic complexity testing]]   | Need student | TD Hocking               |                  |
+| [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
 | [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | Need student | TD Hocking, G Rigaill    | JavaScript       |
 | [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
