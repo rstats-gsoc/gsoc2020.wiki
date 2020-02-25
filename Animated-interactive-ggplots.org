@@ -50,6 +50,7 @@ An ideal student project will also plan to write some tests and
 documentation (vignette, web page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.com/tdhock/animint/blob/master/NEWS][important items from
 the TODO list]]:
 - update margin to work with new grid functions, as explained here https://github.com/tdhock/animint2/issues/31
+- update testing infrastructure to work with CRAN version of RSelenium (currently we use an old version, ropensci/RSelenium@22f06b9f2a675015d0daa3318319044e4e60d2fa).
 - object-oriented implementation of geoms -- currently they are
   implemented with a lot of conditional code (if geom is point then,
   else if geom is rect then, etc). Move that code to a new method
