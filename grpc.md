@@ -28,20 +28,20 @@ There are two main code paths in the grpc system - grpc clients / senders and  g
 
 *Authentication* - grpc also supports creating and sending authentication tokens (such as Oauth2 tokens) as metadata attached to each message.
 
-*Streaming* - support sending multiple messages over a single connection. 
+*Streaming* - support sending multiple messages over a single connection. Because sessions may be long-lived, the server may need to fork to handle multiple requests.
 
 ## Expected impact
 
 Allows R to interoperate with other gRPC projects. [Apache Arrow](https://arrow.apache.org/blog/2019/10/13/introducing-arrow-flight/) is one, as are many Google ML products. 
 
-gRPC is also used pretty widely in industry.
+gRPC is also used pretty widely in industry as a language agnostic way to connect microservices.
 
 
 ## Mentors
 
-- EVALUATING MENTOR: Neal Fultz <nfultz@ucla.edu> is the author of R packages `grpc` and `stackoverflow`. He is the data science lead at UCLA Social Science Computing and the principal of NJNM consulting, and coorganizer of the Los Angeles R User Group from 2010-2014.
+- EVALUATING MENTOR: Neal Fultz <<nfultz@ucla.edu>> is the author of R packages `grpc` and `stackoverflow`. He is the data science lead at UCLA Social Science Computing and the principal of NJNM consulting, and coorganizer of the Los Angeles R User Group from 2010-2014.
 
-- SECOND MENTOR - Gergely Daroczi <gergely@system1.com> is the author of `Rapporter` and the `AWR` packages. He is a Director of Data Science at System1, and the organizer of the Budapest R User Group.
+- SECOND MENTOR - Gergely Daroczi <<gergely@system1.com>> is the author of `Rapporter` and the `AWR` packages. He is a Director of Data Science at System1, and the organizer of the Budapest R User Group.
 
 ## Tests
 
@@ -59,6 +59,8 @@ Ask some hard questions that will give you insight about how the students write 
 - Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
 
 - Hard: Write an Rcpp function which takes an integer, `n`, and an R function, `callback`. The Rcpp function should draw `n` samples from the normal distribution, and execute the call back function on each sample that is greater than zero.
+
+- Hard: Install the grpc R package from source or rebuild the docker container on a newer version of debian.
 
 
 ## Solutions of tests
