@@ -18,25 +18,30 @@ https://github.com/eddelbuettel/rprotobuf - Protobuf for R
 
 https://github.com/grpc/grpc - underlying C library
 
-## Details of your coding project
+## Details 
 
-The student will add or extend the functions in the grpc package from both R and the underlying C code.  
+The student will add and extend the functionality in the grpc package from both R and the underlying C wrapper code.
+
+There are two main code paths in the grpc system - grpc clients / senders and  grpc servers / receivers. The student will add features to each.
+
+*Security* - gRPC can use TLS to encrypt the messages sent. This needs to be configured when a new connection is created.
+
+*Authentication* - grpc also supports creating and sending authentication tokens (such as Oauth2 tokens) as metadata attached to each message.
+
+*Streaming* - support sending multiple messages over a single connection. 
 
 ## Expected impact
 
-Allows R to interoperate with other gRPC projects. [Apache Arrow](https://arrow.apache.org/blog/2019/10/13/introducing-arrow-flight/) is one, as are many Google ML products. gRPC is also used pretty widely in industry.
+Allows R to interoperate with other gRPC projects. [Apache Arrow](https://arrow.apache.org/blog/2019/10/13/introducing-arrow-flight/) is one, as are many Google ML products. 
+
+gRPC is also used pretty widely in industry.
 
 
 ## Mentors
 
-MENTORS: fill in this part. each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor). Please provide contact info for each mentor, along with qualifications. 
-
-IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be required to do the three evaluations of the student during the summer. In previous years we have had issues with mentors who do not fill in evaluations, and when this happens R project is penalized (money is taken away), although students are not penalized (students are passed by default if no mentor eval is submitted). Therefore one mentor must take responsibility for doing the evaluations, and you must indicate that here, and your student must indicate that as well in the application. If it is not clear which mentor will be the EVALUATING mentor then your project will not be accepted. Example:
-
-
 - EVALUATING MENTOR: Neal Fultz <nfultz@ucla.edu> is the author of R packages `grpc` and `stackoverflow`. He is the data science lead at UCLA Social Science Computing and the principal of NJNM consulting, and coorganizer of the Los Angeles R User Group from 2010-2014.
 
-- SECOND MENTOR - TBD
+- SECOND MENTOR - Gergely Daroczi <gergely@system1.com> is the author of `Rapporter` and the `AWR` packages. He is a Director of Data Science at System1, and the organizer of the Budapest R User Group.
 
 ## Tests
 
@@ -50,8 +55,11 @@ Ask some hard questions that will give you insight about how the students write 
  Please modify the suggestions below to make them specific for your project.
 
 - Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
+
 - Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
+
+- Hard: Write an Rcpp function which takes an integer, `n`, and an R function, `callback`. The Rcpp function should draw `n` samples from the normal distribution, and execute the call back function on each sample that is greater than zero.
+
 
 ## Solutions of tests
 
