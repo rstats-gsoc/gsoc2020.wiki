@@ -7,7 +7,7 @@ R provides facilities to handle sqlite databases which are very light and effici
 There are several packages that can read and write to sqlite database but nothing interactive is available to our knowledge
 * RSQLite
 * sqldf
-* Rstudio connections pane[[https://db.rstudio.com/rstudio/connections/]]
+* Rstudio connections pane [[https://db.rstudio.com/rstudio/connections/]]
 
 ## Details of your coding project
 
@@ -22,21 +22,20 @@ A quick and handy tool to explore sqlite databases from within R.
 Students, please contact mentors below after completing at least one of the tests below.
 
 * EVALUATING MENTOR: Vijay Barve vijay.barve@gmail.com is the author and maintainer of bdvis and a key member in the bdverse development team. Vijay is a biodiversity data scientist and has been a GSoC student and mentor since 2012 with the R project organization. Vijay has contributed to several packages on CRAN.
-* Thiloshon Nagarajah thiloshon@gmail.com is the Shiny lead of the bdverse development team. He was past GSoC and GCI student for Fedora Project, Sahana Foundation and R Language. Thiloshon joined bdverse through Google Summer of Code in 2017 and has been a student, contributor, mentor and now, a core member of the bdverse team.
+* Thiloshon Nagarajah thiloshon@gmail.com is the Shiny lead of the bdverse development team. He was past GSoC and GCI student for Fedora Project, Sahana Foundation and R Language. Thiloshon joined bdverse through Google Summer of Code in 2017 and has been a student, contributor, mentor and now a core member of the bdverse team.
 * Narayani Barve narayani.ku@gmail.com is a biodiversity informatics scientist and was a GSoC student (2014) as well as a mentor (2016-2019) with the R project organization. She developed the package ENMGadgets and has contributed to various other R packages. She has extensive experience working with spatial information and large scale databases.
 
 
 ## Tests
 
-Students, please do one or more of the following tests before
-contacting the mentors above.
+Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: Create a SQLite database from R and populate dummy data.
-- Easy: Document differences in SQLite vs other DBs and when to use which in a markdown file.
-- Medium: Create a function to take multiple search parameters as an argument and query DB data by filtering out these queries.
-- Medium: Document connect between SQLite library vs DBI using a markdown file.
-- Hard: Create a simple R package that incorporates  the function developed as part of the Medium task.
-- Hard: Create a simple package using Golem that contains a Shiny application to view the databases created using SQLite.
+- Easy: Document differences of SQLite vs other DBs, and when to use which in a markdown file.
+- Medium: Create a function to take multiple search parameters as an argument and query DB by filtering out from these queries.
+- Medium: Document connection between SQLite library vs DBI using a markdown file.
+- Hard: Create a simple R package that incorporates the function that was developed as part of the Medium task.
+- Hard: Create a simple package using Golem R package that contains a Shiny application to view the databases created using SQLite.
 
 
 ## Solutions of tests
