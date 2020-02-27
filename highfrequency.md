@@ -23,4 +23,4 @@ The changes to the package reflect the requests of different users of the highfr
 
 ## Mentors
 
-Kris Boudt, Onno Kleen. 
+Kris Boudt, Onno Kleen, Nabil Bouamara. 
