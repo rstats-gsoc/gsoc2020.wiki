@@ -10,6 +10,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 
 **New data management tools**
   * Euronext data support for facilitating research on European stock price determinants
+  * Aggregation is now based on calendar time. Business time aggregation is needed (number of ticks, volume increment, volatility increment)
   
 **Improved functionality to deal with ultra-high frequency data:**
 
