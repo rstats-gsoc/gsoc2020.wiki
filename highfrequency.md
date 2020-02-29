@@ -8,7 +8,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 
 ## Details of your coding project
 
-** New data management tools ** 
+**New data management tools**
   * Euronext data support for facilitating research on European stock price determinants
   
 **Improved functionality to deal with ultra-high frequency data:**
