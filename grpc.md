@@ -41,7 +41,7 @@ gRPC is also used pretty widely in industry as a language agnostic way to connec
 
 - EVALUATING MENTOR: Neal Fultz <<nfultz@ucla.edu>> is the author of R packages `grpc` and `stackoverflow`. He is the data science lead at UCLA Social Science Computing and the principal of NJNM consulting, and coorganizer of the Los Angeles R User Group from 2010-2014.
 
-- SECOND MENTOR - Gergely Daroczi <<gergely@system1.com>> is the author of `Rapporter` and the `AWR` packages. He is a Director of Data Science at System1, and the organizer of the Budapest R User Group.
+- SECOND MENTOR - Gergely Daroczi <<daroczig@rapporter.net>> is the author of eg `pander`, `AWR`, `botor` and `logger` packages. He is a Director of Data Ops at System1, and the organizer of the Budapest Users of R Network, a satRday in 2016 and the European R Users Meeting 2018.
 
 ## Tests
 
