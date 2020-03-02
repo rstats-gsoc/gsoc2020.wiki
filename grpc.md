@@ -1,5 +1,3 @@
-# Work In Progress
-
 ## Background
 
 gRPC is a description format and library for services built on top of Protobuf. I wrote an R wrapper to the core C library in 2017,  but it is lacking several key features:
