@@ -18,7 +18,9 @@ There is the HighFreq package that provides some functionality to aggregate trad
  * Calculation and evaluation of jump matrix based on intraday tests (Li, J., Todorov, V, Tauchen, G. & Lin, H. 2019. Rank Tests at Jump Events. Journal of Business and Economic Statistics. 37: 312-321.) 
  * Cholesky-based realized covariance estimation (Boudt, K., Laurent, S., Lunde, A., Quaedvlieg, R., & Sauri, O. (2017). Positive semidefinite integrated covariance estimation, factorizations and asynchronicity. Journal of econometrics, 196(2), 347-367.)
  * Jump tests that are robust to drift burst.  
+ * The drift burst test (Christensen, K., Oomen, R. C., & Renò, R. (2018). The drift burst hypothesis. Working paper).
  * Estimate lead/lag relationships. See https://github.com/philipperemy/lead-lag. Provides an implementation in Python/Cython, based on: https://arxiv.org/pdf/1303.4871.pdf
+ * Simulate data (constant volatility, periodicity, jumps, etc.) 
 
 
 * Fixing bugs
