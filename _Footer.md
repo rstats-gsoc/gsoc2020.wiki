@@ -1,1 +1,1 @@
- [Kapil] https://github.com/thisiskapil/MinizincTest 
+ KAPIL , [Github Profile](https://github.com/thisiskapil/MinizincTest), [Tests](https://github.com/thisiskapil/MinizincTest)
