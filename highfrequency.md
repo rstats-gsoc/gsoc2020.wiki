@@ -17,9 +17,11 @@ There is the HighFreq package that provides some functionality to aggregate trad
 * Estimators for the serial correlation in microstructure noise (Jacod, J., Li, Y., & Zheng, X. (2017). Statistical properties of microstructure noise. Econometrica, 85(4), 1133-1174. Li, Z. M., & Linton, O. B. (2019). A ReMeDI for microstructure noise.)
  * Calculation and evaluation of jump matrix based on intraday tests (Li, J., Todorov, V, Tauchen, G. & Lin, H. 2019. Rank Tests at Jump Events. Journal of Business and Economic Statistics. 37: 312-321.) 
  * Cholesky-based realized covariance estimation (Boudt, K., Laurent, S., Lunde, A., Quaedvlieg, R., & Sauri, O. (2017). Positive semidefinite integrated covariance estimation, factorizations and asynchronicity. Journal of econometrics, 196(2), 347-367.)
- * Jump tests that are robust to drift burst.  
- * The drift burst test (Christensen, K., Oomen, R. C., & Renò, R. (2018). The drift burst hypothesis. Working paper).
+ * Jump tests that are robust to drift burst. 
  * Estimate lead/lag relationships. See https://github.com/philipperemy/lead-lag. Provides an implementation in Python/Cython, based on: https://arxiv.org/pdf/1303.4871.pdf
+ * High-frequency RV/BV/jump test (Christensen, K., Oomen, R. C., & Podolskij, M. (2014). Fact or friction: Jumps at ultra high frequency. Journal of Financial Economics, 114(3), 576-599.; Lee, S. S., & Mykland, P. A. (2012). Jumps in equilibrium prices and market microstructure noise. Journal of Econometrics, 168(2), 396-406.)
+ * The drift burst test (Christensen, K., Oomen, R. C., & Renò, R. (2018). The drift burst hypothesis. Working paper).
+ * Correction for spurious jumps (Bajgrowicz, P., Scaillet, O., & Treccani, A. (2016). Jumps in high-frequency data: Spurious detections, dynamics, and news. Management Science, 62(8), 2198-2217.)
  * Simulate data (constant volatility, periodicity, jumps, etc.) 
 
 
