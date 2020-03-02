@@ -62,8 +62,8 @@ Students, please contact mentors below after completing at least one of the test
  
 ## References
 
-Colwell, R. K., and Rangel, T. F. (2009). Hutchinson’s Duality: The once and future niche. Proceedings of the National Academy of Sciences 106(2): 19651–58. 
-Ferrier, S., Manion, G., Elith, J., & Richardson, K. (2007). Using generalized dissimilarity modelling to analyse and predict patterns of beta diversity in regional biodiversity assessment. Diversity and Distributions, 13(3), 252-264.
-Kindt R, Coe R. (2005). Tree diversity analysis. A manual and software for common statistical methods for ecological and biodiversity studies. World Agroforestry Centre (ICRAF), Nairobi (Kenya). ISBN 92-9059-179-X.
-Soberón, J. and Peterson A. T. (2005) Interpretation of Models of Fundamental Ecological Niches and Species’ Distributional Areas. Biodiversity Informatics 2: 1–10.
-Velásquez-Tibatá J. (2019). WhereNext: Biological Survey Recommending System Based on General Dissimilarity Modeling. R package version 1.0.0.
+- Colwell, R. K., and Rangel, T. F. (2009). Hutchinson’s Duality: The once and future niche. Proceedings of the National Academy of Sciences 106(2): 19651–58. 
+- Ferrier, S., Manion, G., Elith, J., & Richardson, K. (2007). Using generalized dissimilarity modelling to analyse and predict patterns of beta diversity in regional biodiversity assessment. Diversity and Distributions, 13(3), 252-264.
+- Kindt R, Coe R. (2005). Tree diversity analysis. A manual and software for common statistical methods for ecological and biodiversity studies. World Agroforestry Centre (ICRAF), Nairobi (Kenya). ISBN 92-9059-179-X.
+- Soberón, J. and Peterson A. T. (2005) Interpretation of Models of Fundamental Ecological Niches and Species’ Distributional Areas. Biodiversity Informatics 2: 1–10.
+- Velásquez-Tibatá J. (2019). WhereNext: Biological Survey Recommending System Based on General Dissimilarity Modeling. R package version 1.0.0.
