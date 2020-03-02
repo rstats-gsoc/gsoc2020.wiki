@@ -19,6 +19,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[bddashboard: Interactive Biodiversity Data Dashboard]] |Student Proposed| Thiloshon Nagarajah, Vijay Barve, Tomer Gueta| JavaScript |
 | [[highfrequency]] |Potential student| Kris Boudt, Onno Kleen|
 | [[rsqliteadmin : sqlite admin tool in R shiny]] | Need student | Vijay Barve, Thiloshon Nagarajah, Narayani Barve | |
+| [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Vijay Barve, Narayani Barve A. Townsend Peterson| |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
