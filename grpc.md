@@ -45,22 +45,16 @@ gRPC is also used pretty widely in industry as a language agnostic way to connec
 
 ## Tests
 
-# TODO!
-
 Students, please do one or more of the following tests before
 contacting the mentors above.
 
-MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
+- Easy: Write an Rcpp function which takes an integer, `n`, and an R function, `callback`. The Rcpp function should draw `n` samples from the normal distribution, and execute the call back function on each sample that is greater than zero.
 
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
+- Medium: Install the grpc R package from source, or rebuild the docker container on a newer version of debian.
 
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
+- Medium: Modify the grpc client timeout to take it's value from `options()`. See also https://github.com/nfultz/grpc/issues/28
 
-- Hard: Write an Rcpp function which takes an integer, `n`, and an R function, `callback`. The Rcpp function should draw `n` samples from the normal distribution, and execute the call back function on each sample that is greater than zero.
-
-- Hard: Install the grpc R package from source or rebuild the docker container on a newer version of debian.
+- Hard: Build and check the grpc package on Windows. See also https://github.com/nfultz/grpc/issues/21
 
 
 ## Solutions of tests
