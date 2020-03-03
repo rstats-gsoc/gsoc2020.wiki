@@ -143,3 +143,18 @@ be selected.
 
 - Students, please post a link to your test results here.
 - STUDENT NAME, STUDENT EMAIL, LINK TO TEST RESULTS
+
+Name: Anshul Goel
+
+Course: BS_MS Student in Economics
+
+University: Indian Institute of Technology, Kanpur
+
+email: anshul96go@gmail.com, ganshul@iitk.ac.in
+
+Easy Test: 
+[[http://bl.ocks.org/anshul96go/raw/3c8a70d3c7f9ae1f7701be9d1a127d9d/][Result]]
+[[https://github.com/anshul96go/R_animint2][Code]]
+
+Medium Test:
+[[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][link]]
