@@ -111,7 +111,7 @@ be selected.
   =animint2gist=. Include a link to your bl.ocks.org viz along with your R source code. Even better: use animint2 to visualize some data from your domain of
   expertise. Show an example of an error that you see when
   animint2 is loaded/attached at the same time as standard ggplot2.
-- Medium: translate an [[http://vis.supstat.com/categories.html#animation-ref][example of the animation package]] into an
+- Medium: translate an [[https://yihui.org/animation/examples/][example of the animation package]] into an
   Animint. Do not do [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][one of the examples that has already been
   ported]]. Post a link to your result on the [[https://github.com/tdhock/animint/wiki/Ports-of-animation-examples][Ports of animation
   examples]] page on the Animint wiki.
