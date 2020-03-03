@@ -24,8 +24,10 @@ There is the HighFreq package that provides some functionality to aggregate trad
  * Correction for spurious jumps (Bajgrowicz, P., Scaillet, O., & Treccani, A. (2016). Jumps in high-frequency data: Spurious detections, dynamics, and news. Management Science, 62(8), 2198-2217.)
  * Decomposition of RCov in realized semicovariance (Bollerslev, T., Patton, A. J., Li, J., & Quaedvlieg, R. (2019). Realized semicovariances. Econometrica)
 
+
+
 **Functionality to simulate high frequency data:**
- * Simulate high-frequency price data under various configurations for the spot volatility and presence of jumps and microstructure noise.  
+ * Simulate high-frequency price data under various configurations for the spot volatility and presence of jumps and microstructure noise. This could also include multivariate simulation with (possibly time-varying) correlations between the price paths.
 
 
 * Fixing bugs
