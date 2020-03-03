@@ -22,7 +22,10 @@ There is the HighFreq package that provides some functionality to aggregate trad
  * High-frequency RV/BV/jump test (Christensen, K., Oomen, R. C., & Podolskij, M. (2014). Fact or friction: Jumps at ultra high frequency. Journal of Financial Economics, 114(3), 576-599.; Lee, S. S., & Mykland, P. A. (2012). Jumps in equilibrium prices and market microstructure noise. Journal of Econometrics, 168(2), 396-406.)
  * The drift burst test (Christensen, K., Oomen, R. C., & Renò, R. (2018). The drift burst hypothesis. Working paper).
  * Correction for spurious jumps (Bajgrowicz, P., Scaillet, O., & Treccani, A. (2016). Jumps in high-frequency data: Spurious detections, dynamics, and news. Management Science, 62(8), 2198-2217.)
- * Simulate data (constant volatility, periodicity, jumps, etc.) 
+ * Decomposition of RCov in realized semicovariance (Bollerslev, T., Patton, A. J., Li, J., & Quaedvlieg, R. (2019). Realized semicovariances. Econometrica)
+
+**Functionality to simulate high frequency data:**
+ * Simulate high-frequency price data under various configurations for the spot volatility and presence of jumps and microstructure noise.  
 
 
 * Fixing bugs
