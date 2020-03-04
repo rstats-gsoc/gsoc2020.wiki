@@ -29,6 +29,10 @@ Some Visualizations: Frequency of Updated R Packages (monthly/yearly), Frequency
    Some expectations here are: obtaining the total number of R packages/repos on GitHub, most starred repos, trending 
    repos per day/week/month, trending developers, etc
 
+# Skills
+
+R, JavaScript
+
 # Expected impact
 
 The importance of this project lies in the fact that several key players in the R ecosystem would function better
