@@ -48,6 +48,16 @@ Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Explorer, past me
 
 # Tests
 
+1. Create an R function that can run searches on the GitHub API and retrieve R language repos per month per year. The function should take one argument (year) and when called should return .rds files containing data for R language repos that were created in each month of that year. 
+
+Create a second function that can read and combine the data from all .rds files gotten from the output above, and save them as one CSV file and one JSON file.
+
+An example of this system is already available by Hadley here: https://github.com/hadley/r-on-github
+You may only need to adapt the code appropriately
+
+2. Design a way of downloading all tweets that contain the #rstats hashtag every day and stack them day by day without losing tweets or having duplicate tweets. You may want to consider using a continuous integration tool like Travis to daily run a script that pulls the data and joins it to previously stored data.
+
+
 
 # Solutions of tests
 
