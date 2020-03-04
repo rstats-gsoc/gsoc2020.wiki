@@ -7,6 +7,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                        | Status       | Mentors                  | Non-R languages? |
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
+| [[mcmcse: updates, cleanup, and efficiency]] | Need student | Dootika Vats, James Felgal| C++            |
 | [[MCMC for forensic science]] | Need student | TD Hocking, G Hampikian| C/C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
 | [[Asymptotic complexity testing]]   | Potential students | TD Hocking               |                  |
