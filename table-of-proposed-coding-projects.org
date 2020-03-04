@@ -20,7 +20,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[highfrequency]] |Potential student| Kris Boudt, Onno Kleen|
 | [[rsqliteadmin : sqlite admin tool in R shiny]] | Need student | Vijay Barve, Thiloshon Nagarajah, Narayani Barve | |
 | [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Narayani Barve, Vijay Barve, A. Townsend Peterson| |
-| [[mcmcse: updates, cleanup, and efficiency]] | Need student | Dootika Vats, James Felgal| C++            |
+| [[mcmcse: updates, cleanup, and efficiency]] | Need student | Dootika Vats, James Flegal| C++            |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
