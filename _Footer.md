@@ -1,1 +1,1 @@
-2. KAPIL [Github Profile](https://github.com/thisiskapil), [Tests](https://github.com/thisiskapil/minizinc_tests)
+THIS IS THE FOOTER, DO NOT EDIT
