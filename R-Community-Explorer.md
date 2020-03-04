@@ -72,7 +72,7 @@ You may only need to adapt the code appropriately
 
 # Solutions of tests
 
-Students, please post a link to your test results here.
+Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
 
 1. Name - Akshit Achara The implementation can be found at : [Tests](https://github.com/acharaakshit/rcEXP). It would be great if I can get some feedback for this!
 2. Name - Meet Bhatnagar, [Project_Results](https://github.com/MeetDarkPow/R-Community-Analysis.git).
