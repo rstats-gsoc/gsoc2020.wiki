@@ -24,7 +24,7 @@ The package mcmcse has been dowloaded over 30,000 times and has 71 citations on 
 ## Mentors
 
 - EVALUATING MENTOR: Dootika Vats <dootika@iitk.ac.in> is the author and maintainer of R package mcmcse and a contributor on R package stableGR. She was a GSoC student participant in 2015 for this same package and an expert in MCMC output analysis.
-- James Flegal <jfelgal@ucr.edu> is the founding author of the package and an expert in MCMC output analysis
+- James Flegal <jflegal@ucr.edu> is the founding author of the package and an expert in MCMC output analysis
 
 ## Tests
 
