@@ -7,7 +7,6 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                        | Status       | Mentors                  | Non-R languages? |
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
-| [[mcmcse: updates, cleanup, and efficiency]] | Need student | Dootika Vats, James Felgal| C++            |
 | [[MCMC for forensic science]] | Need student | TD Hocking, G Hampikian| C/C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
 | [[Asymptotic complexity testing]]   | Potential students | TD Hocking               |                  |
@@ -21,6 +20,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[highfrequency]] |Potential student| Kris Boudt, Onno Kleen|
 | [[rsqliteadmin : sqlite admin tool in R shiny]] | Need student | Vijay Barve, Thiloshon Nagarajah, Narayani Barve | |
 | [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Narayani Barve, Vijay Barve, A. Townsend Peterson| |
+| [[mcmcse: updates, cleanup, and efficiency]] | Need student | Dootika Vats, James Felgal| C++            |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
