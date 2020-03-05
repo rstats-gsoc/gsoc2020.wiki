@@ -4,7 +4,7 @@ The [highfrequency](https://github.com/jonathancornelissen/highfrequency) packag
 
 ## Related work
 
-There is the HighFreq package that provides some functionality to aggregate trades and quotes data. 
+There is the HighFreq package that provides some functionality to aggregate trades and quotes data but which is not available on CRAN. 
 
 ## Details of your coding project
 
