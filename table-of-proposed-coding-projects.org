@@ -14,7 +14,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | Potential students | TD Hocking, G Rigaill    | JavaScript       |
 | [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
-| [[MiniZinc Interface for R]]        | Potential student | Lars Kotthoff, HW Borchers | Python, MiniZinc |
+| [[MiniZinc Interface for R]]        | Potential student | L Kotthoff, HW Borchers | Python, MiniZinc |
 | [[R Community Explorer]]         | Need student | Ben Ubah, Rick Pack      |      JavaScript            |
 | [[bddashboard: Interactive Biodiversity Data Dashboard]] |Student Proposed| Thiloshon Nagarajah, Vijay Barve, Tomer Gueta| JavaScript |
 | [[highfrequency]] |Potential student| Kris Boudt, Onno Kleen|
