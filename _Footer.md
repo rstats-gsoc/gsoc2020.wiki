@@ -1,1 +1,2 @@
-THIS IS THE FOOTER, DO NOT EDIT THIS, INSTEAD EDIT THE PAGE SOURCE (EDIT BUTTON ON UPPER RIGHT OF PAGE)
+Name:Rohit Yadav Email:rohityadavthat@gmail.com
+GitHub:https://github.com/rohit885/gsoc-solutions
