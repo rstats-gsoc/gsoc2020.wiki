@@ -93,6 +93,7 @@ STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS
 1.  VISHESH TRIPATHI  [Github profile.](https://github.com/12VISHESH) [Tests.](https://github.com/12VISHESH/minizinc_tests)
 2. KAPIL [Github profile.](https://github.com/thisiskapil) [Tests.](https://github.com/thisiskapil/MinizincTest)
 
+3. AKSHIT ACHARA [Tests.] https://github.com/acharaakshit/RMiniZinc
 (Students are asked to contact the mentor(s) before entering this information.)
 
 
