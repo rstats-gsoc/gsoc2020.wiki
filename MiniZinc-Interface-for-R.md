@@ -51,11 +51,11 @@ It will also be possible to send in user-defined models as text (in the MiniZinc
 
 *(Students, please contact mentors below after completing at least one of the tests below.)*
 
-- EVALUATING MENTOR: Lars Kotthoff, University of Wyoming.
+- EVALUATING MENTOR: Lars Kotthoff <larsko@uwyo.edu>, University of Wyoming, is co-author and maintainer of several CRAN packages and has extensive experience with constraint programming. He has served as a mentor for several R-GSoC projects during the last years.
 
 - CO-MENTOR: Hans W. Borchers <hwborchers@gmail.com> is the author of packages on CRAN and R-Forge and the maintainer of the Optimization and the Numerical Mathematics task views. He has served as a mentor for several R-GSoC projects during the last years.
 
-- CO-MENTOR: 
+- CO-MENTOR: Guido Tack <guido.tack@monash.edu>, Monash University, is one of the maintainers of MiniZinc.
 
 ## MiniZinc Resources
 
