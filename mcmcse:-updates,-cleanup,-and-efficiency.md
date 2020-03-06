@@ -43,4 +43,5 @@ Ask some hard questions that will give you insight about how the students write 
 
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
-- Kushagra Gupta, http://github.com/kushagragpt99, https://github.com/kushagragpt99/GSoC_mcmcse_tests_2020
+[Test Results](https://github.com/MeetDarkPow/GSOC-2020)
+- Kushagra Gupta, [GitHub profile](http://github.com/kushagragpt99), [Test results] (https://github.com/kushagragpt99/GSoC_mcmcse_tests_2020)
