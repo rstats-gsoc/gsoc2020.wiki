@@ -35,4 +35,6 @@ Students, please do one or more of the following tests before contacting the men
 ## Solutions of tests
 
 Students, please post a link to your test results here.
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+- Name:Rohit Yadav Email:rohityadavthat@gmail.com
+GitHub:https://github.com/rohit885/gsoc-solutions
+
