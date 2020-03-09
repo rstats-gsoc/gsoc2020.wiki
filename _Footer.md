@@ -1,1 +1,1 @@
-Ashraf Ali - Computer Science UCD - [Test Results](https://github.com/ash-xyz/grpc-challenges)
+Don't edit footer
