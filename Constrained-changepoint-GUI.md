@@ -34,7 +34,7 @@ In this project, we propose to develop gfpopGUI, a graphical user interface (GUI
 
 In particular the minimal set of features for the gfpopGUI system are three linked displays:
 
-1. Visualization of the current graph, with possibility to add/edit nodes/edges.
+1. Visualization of the current graph, with possibility to add/edit nodes/edges. For me the whole point of the GUI is to make it easy to create the graph using visual nodes/edges, rather than by editing a data table (which is already possible in R code). Can you think about a way to achieve that? I'm thinking about something like this https://bl.ocks.org/cjrd/6863459
 2. Overview visualization of an entire data set along with the optimal model for a given graph.
 3. Details visualization of zoomed/scrolled subset of data.
 
@@ -43,6 +43,8 @@ Additional features include
 1. A public web server (e.g. gfpopGUI.shinyapps.io) where anyone can use gfpopGUI.
 2. Features for adding/editing labels for desired changes/states in the current data set, and computing the number of incorrectly predicted labels for the current graph/model.
 3. Linking between the plot of the data set and the plot of the graph: hovering/clicking a node/edge in the graph should highlight all segments/changes in the plot of the data (and vice versa).
+Another thing that I would like to see is interactive highlights/linking between the two visualizations (graph and data). 
+- when you hover the pointer over a node or edge in the graph, we should see a highlight of the corresponding segments/changepoints in the data.- when you hover the pointer over a segment or changepoint in the data, we should see a highlight of the corresponding nodes/edges in the graph. 
 4. Features for saving user-specific models and sharing them with others.
 5. A web API for downloading data sets, labels, models.
 
