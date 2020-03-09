@@ -29,7 +29,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 **Functionality to simulate high frequency data:**
  * Simulate high-frequency price data under various configurations for the spot volatility and presence of jumps and microstructure noise. This could also include multivariate simulation with (possibly time-varying) correlations between the price paths.
 
-One simulation method could be that of (Bollerslev, Patton, Quaedvlieg (2015). Exploiting the errors: A simple approach for improved volatility forecasting (Appendix)
+One simulation method could be that of (Bollerslev, Patton, Quaedvlieg (2015). Exploiting the errors: A simple approach for improved volatility forecasting (Appendix))
 
 
 
