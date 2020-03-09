@@ -43,7 +43,6 @@ Additional features include
 1. A public web server (e.g. gfpopGUI.shinyapps.io) where anyone can use gfpopGUI.
 2. Features for adding/editing labels for desired changes/states in the current data set, and computing the number of incorrectly predicted labels for the current graph/model.
 3. Linking between the plot of the data set and the plot of the graph: hovering/clicking a node/edge in the graph should highlight all segments/changes in the plot of the data (and vice versa).
-Another thing that I would like to see is interactive highlights/linking between the two visualizations (graph and data). 
 - when you hover the pointer over a node or edge in the graph, we should see a highlight of the corresponding segments/changepoints in the data.
 - when you hover the pointer over a segment or changepoint in the data, we should see a highlight of the corresponding nodes/edges in the graph. 
 4. Features for saving user-specific models and sharing them with others.
