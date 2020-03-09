@@ -19,14 +19,14 @@ render these information via interactive visualization and data-widgets. However
 
 1a. CRAN Exploration - Develop R scripts that extract CRAN logs and R package metadata, tidy and analyze the data, store them and produce visualizations. Track information like: total number of packages on CRAN, daily downloads, monthly downloads, yearly downloads, most depended-upon packages, top 50 downloaded packages in a time span, popular package keywords, popular package authors, most active authors (based on package update frequency), etc
 Some Visualizations: Frequency of Updated R Packages (monthly/yearly), Frequency of New R Packages (monthly/yearly), word-cloud of package keywords, etc. Could package authors see a network of dependencies around their packages, and possibly see which packages get affected if their package is removed from CRAN?
-Connect this data to a dashboard using JavaScript.
+Possibly connect this data to a dashboard using JavaScript.
 
 1b. CRAN Task Views - Write R code that reads and analyzes data from CRAN Task Views. Rank task view packages based on downloads and update frequency.
 
 2. Twitter exploration of #rstats tweets via Twitter API based on `rtweet` R package.
   
    Some coding expectations here are: extracting as much past #rstats tweets as possible, updating this archived data with latest #rstats tweets daily, tidying this data and storing it, obtaining the frequency and average of #rstats tweets per day/week/month, trending #rstats topics per day/week/month, most popular #rstats tweet accounts, etc. 
-Connect this data to a dashboard using JavaScript.
+Possibly connect this data to a dashboard using JavaScript.
 
 Please find some ideas here: https://gadenbuie.shinyapps.io/tweet-conf-dash/
 
@@ -34,7 +34,8 @@ Please find some ideas here: https://gadenbuie.shinyapps.io/tweet-conf-dash/
    
    Some expectations here are: obtaining the total number of R packages/repos on GitHub, most starred repos, trending 
    repos per day/week/month, trending developers, etc. 
-   Connect this data to a dashboard using JavaScript.
+   Maintain an open log of data for all GitHub R repos for others to download and explore since it is not easy for everyone to download this data from the GitHub API easily.
+   Possibly connect this data to a dashboard using JavaScript.
 
 # Skills
 
