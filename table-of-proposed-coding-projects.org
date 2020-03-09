@@ -22,6 +22,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Narayani Barve, Vijay Barve, A. Townsend Peterson| |
 | [[mcmcse: updates, cleanup, and efficiency]] | Potential student  | Dootika Vats, James Flegal| C++            |
 | [[A comparative study of uniform high dimensional samplers]] | Need student | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R           |
+| [[Better solvers for the owl package]] | Need student | Johan Larsson, Jonas Wallin | C++            |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
