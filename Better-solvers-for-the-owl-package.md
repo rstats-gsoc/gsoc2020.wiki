@@ -45,7 +45,7 @@ FISTA to solve the problem.
 * EVALUATING MENTOR: Johan Larsson (<johan.larsson@stat.lu.se>) is a PhD student in statistics at the Department of statistics, Lund University and author of the R package owl (as well as eulerr and qualpalr). Johan was mentor for the R GSOC project sgdnet 2019 and student for the same project 2018.
 * Jonas Wallin (<jonas.wallin@stat.lu.se>) is an assistant professor at the department of statistics, Lund University. PhD in mathematical statistics.
 
-Students, please contact mentors below after completing at least one
+Students, please contact mentors above after completing at least one
 of the tests below.
 
 ## Tests
