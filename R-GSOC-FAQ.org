@@ -1,3 +1,7 @@
+** I am a university professor, can I mentor one of my students?
+
+In the past we have accepted students from the same department as their mentor, as long as there is another co-mentor from another institution --- the idea is to encourage students to join the wider R package development community, and to make sure the project is beneficial to the wider useR community. Please keep in mind that the point of GSOC is to bring new students into the free/open-source software development, and not to finance the summer research projects of university students.
+
 ** Who can be a mentor?
 
 Each GSOC mentor should be ready to spend some time advising their student on their R coding project. For a particular project, we normally require two mentors from different physical institutions (this helps to make sure that students still get mentorship, even if one of the two mentors drops out of GSOC). For each project there should be at least one mentor with: 
