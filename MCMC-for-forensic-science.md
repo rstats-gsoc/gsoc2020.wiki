@@ -1,16 +1,18 @@
 ## Background
 
-Probabilistic genotyping algorithms are used to compute match probabilities in forensic science. TODO more background on EPGs.
+Probabilistic genotyping algorithms are used to compute match probabilities in forensic science. But the field is dominated by closed-source proprietary software.
 
 ## Related work
 
 - seqinr::read.abif reads the binary fsa format in which many EPGs are saved.
-- TODO list of R packages related to forensic science.
 
 ## Details of your coding project
 
-Write a new R package that implements an existing probabilistic genotyping algorithm.
-TODO more details. What publication? What implementations exist in other languages?
+Write a new R package that implements the existing probabilistic genotyping algorithm described in https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008327
+
+Prototyping using the "Bayesian packages for general model fitting" listed here: https://cloud.r-project.org/web/views/Bayesian.html
+
+After prototyping we may think about implementing our own (more efficient?) MCMC sampler in C++ and interfacing that with R.
 
 ## Expected impact
 
@@ -22,7 +24,7 @@ Students, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the author of many R packages related to machine learning, and has been GSOC-R mentor since 2013.
-- TODO Other Dev <other.dev@gmail.com> maybe Eduardo?
+- Edoardo Serra <edoardoserra@boisestate.edu> 
 
 ## Tests
 
@@ -33,9 +35,9 @@ MENTORS: write several tests that potential students can do to demonstrate their
 Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
  Please modify the suggestions below to make them specific for your project.
 
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
+- Easy: download data from https://lftdi.camden.rutgers.edu/provedit/files/ then use seqinr::read.abif to read and seqinr::plotabif to plot an fsa file.
+- Medium: make a similar multi-panel ggplot with facet_grid.
+- Hard: Demonstrate your capability in one of the "Bayesian packages for general model fitting" listed here: https://cloud.r-project.org/web/views/Bayesian.html, or in writing an R package with C++ code.
 
 ## Solutions of tests
 
