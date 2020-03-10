@@ -51,12 +51,7 @@ of the tests below.
 ## Tests
 
 Students, please do one or more of the following tests before
-contacting the mentors above. Please observe that you need to have experience in both R and C++ to participate in this
-project.
-
-MENTORS: write several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
+contacting the mentors above.
 
 - Easy: download the R package owl. Fit SLOPE and lasso (hint: see the `lambda` argument in `owl()`) models **using the owl package** to the `abalone` data set that comes with owl. Plot the results. What are the similarities and differences?
 - Medium: write a function using RcppArmadillo that computes the proximal operator for SLOPE using Algorithm 3 (FastProxSL1) from Bogdan et al 2015 (SLOPE: adaptive variable selection via convex optimization). Compare the result with `SLOPE:::prox_sorted_L1()` (observe that this function uses a different algorithm than the one you are supposed to implement)
