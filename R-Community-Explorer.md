@@ -69,7 +69,7 @@ You may only need to adapt the code appropriately
 
 2. Design a way of downloading all tweets that contain the #rstats hashtag every day and stack them day by day without losing tweets or having duplicate tweets. You may want to consider using a continuous integration tool like Travis to daily run a script that pulls the data and joins it to previously stored data.
 
-3. TBD
+3. Make a simple plot using any of echarts.js, d3.js and plotly.js
 
 # Solutions of tests
 
