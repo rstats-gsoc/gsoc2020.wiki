@@ -38,3 +38,8 @@ Students, please post a link to your test results here.
 - Name:Rohit Yadav Email:rohityadavthat@gmail.com
 GitHub:https://github.com/rohit885/gsoc-solutions
 
+- Name: Alexandros Manochis,  
+Email: alex.manochis@gmail.com,  
+Github: https://github.com/AlexManochis/volume_approximation/tree/gsoc20,  
+Tests completed: Easy, Medium, Hard.
+
