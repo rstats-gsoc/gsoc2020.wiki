@@ -1,1 +1,1 @@
-lease refrain from editing the footer
+Please refrain from editing the footer
