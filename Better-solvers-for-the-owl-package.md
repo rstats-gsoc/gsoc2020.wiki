@@ -61,4 +61,4 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
-- Akarsh Goyal, https://github.com/straw-boy , https://github.com/straw-boy/RStats_GSoC_tests
+- Akarsh Goyal, [Github Profile](https://github.com/straw-boy) , [Test Results](https://github.com/straw-boy/RStats_GSoC_tests)
