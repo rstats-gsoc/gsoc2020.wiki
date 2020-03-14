@@ -44,3 +44,13 @@ Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 - VISHESH TRIPATHI  [Github profile.](https://github.com/12VISHESH) [Tests.](https://github.com/12VISHESH/rsqliteadmin_gsoctask)
 - [Ashwin Ginoria](https://github.com/AshwinGinoria), [Tests](https://github.com/AshwinGinoria/RSQLiteAdmin)
+
+- Divyansh Chawla: [GitHub Profile](https://github.com/divyansh997), Tests:
+
+     [easy1_medium1_search](https://github.com/divyansh997/rsqliteadmin/blob/master/easy1_medium1_search.pdf), [(rmd source file)](https://github.com/divyansh997/rsqliteadmin/blob/master/easy1_medium1_search.Rmd)
+
+     [easy1_medium1_insert](https://github.com/divyansh997/rsqliteadmin/blob/master/easy1_medium1_insert.pdf), [(rmd source file)](https://github.com/divyansh997/rsqliteadmin/blob/master/easy1_medium1_insert.Rmd)
+
+     [hard_test_1](https://github.com/divyansh997/rsqliteadmin/tree/master/rsqliteadmin)
+
+     [hard_test_2](https://github.com/divyansh997/rsqliteadmin_Golem), [(Screencast)](https://youtu.be/rvuyd_VYSnU)
