@@ -46,4 +46,4 @@ Students, please post a link to your test results here.
 - Name: Sarah Abraham,  
 Email: sarah1999abraham@gmail.com,  
 Github Profile: https://github.com/sarahab23,  
-Test Results: https://github.com/sarahab23/MCMC_for_Forensic_Science,  
+Test Results: https://github.com/sarahab23/MCMC_for_Forensic_Science  
