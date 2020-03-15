@@ -54,3 +54,5 @@ Students, please post a link to your test results here.
      [hard_test_1](https://github.com/divyansh997/rsqliteadmin/tree/master/rsqliteadmin)
 
      [hard_test_2](https://github.com/divyansh997/rsqliteadmin_Golem), [(Screencast)](https://youtu.be/rvuyd_VYSnU)
+
+- Sonali Sharma : [Github Profile.](https://github.com/sonali2105) [Tests.](https://github.com/sonali2105/RSQLite_GSOC_TEST)
