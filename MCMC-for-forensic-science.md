@@ -48,7 +48,7 @@ Email: sarah1999abraham@gmail.com,
 Github Profile: https://github.com/sarahab23,  
 Test Results: https://github.com/sarahab23/MCMC_for_Forensic_Science  
 
-- Name:khaled ahmed abdelgalil,
-Email:khaled.abdelgalil96@gmail.com,
+- Name: khaled ahmed abdelgalil,
+Email: khaled.abdelgalil96@gmail.com, 
 Github Profile: https://github.com/khaledlooda,
-Test Results:https://github.com/khaledlooda/Tests-for-the-project-MCMC-for-Forensic-Science-R-Projects-GSOC-2020
+Test Results: //github.com/khaledlooda/Tests-for-the-project-MCMC-for-Forensic-Science-R-Projects-GSOC-2020
