@@ -95,6 +95,8 @@ STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS
 
 3. AKSHIT ACHARA -> [Tests .](https://github.com/acharaakshit/RMiniZinc)
 
+4. Damir Pulatov [Profile.](https://github.com/damirpolat) [Tests. ](https://github.com/damirpolat/minizinc-gsoc-r)
+
 (Students are asked to contact the mentor(s) before entering this information.)
 
 
