@@ -50,9 +50,9 @@ Test Results: https://github.com/sarahab23/MCMC_for_Forensic_Science
 
 - Name: khaled ahmed abdelgalil,Email: khaled.abdelgalil96@gmail.com,Github Profile: https://github.com/khaledlooda, Test Results: https://github.com/khaledlooda/Tests-for-the-project-MCMC-for-Forensic-Science-R-Projects-GSOC-2020
 
-- **Name** : Dhruv Aggarwal,
-**Email** : dhruvaggarwal6@gmail.com,
-**Github Profile** : https://github.com/dA505819
-**Solution to Easy Test** : [EasyTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/easy_test.md)
-**Solution to Medium Test** : [MediumTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/medium_test.md)
-**Solution to Hard Test** : [HardTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/hard_test.md)
+- **Name** : Dhruv Aggarwal,\
+**Email** : dhruvaggarwal6@gmail.com,\
+**Github Profile** : https://github.com/dA505819\
+**Solution to Easy Test** : [EasyTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/easy_test.md)\
+**Solution to Medium Test** : [MediumTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/medium_test.md)\
+**Solution to Hard Test** : [HardTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/hard_test.md)\
