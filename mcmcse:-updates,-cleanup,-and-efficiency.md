@@ -45,3 +45,4 @@ Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 [Test Results](https://github.com/MeetDarkPow/GSOC-2020)
 - Kushagra Gupta, [GitHub profile](http://github.com/kushagragpt99), [Test results](https://github.com/kushagragpt99/GSoC_mcmcse_tests_2020)
+- Sonali Sharma, [GitHub profile](http://github.com/sonali2105), [Test results](https://github.com/sonali2105/GSOC_MCMCSE_TASK)
