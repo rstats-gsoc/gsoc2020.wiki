@@ -52,7 +52,7 @@ Test Results: https://github.com/sarahab23/MCMC_for_Forensic_Science
 
 - **Name** : Dhruv Aggarwal,\
 **Email** : dhruvaggarwal6@gmail.com,\
-**Github Profile** : https://github.com/dA505819,\
+**Github Profile** : [Dhruv Aggarwal](https://github.com/dA505819),\
 **Solution to Easy Test** : [EasyTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/easy_test.md),\
 **Solution to Medium Test** : [MediumTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/medium_test.md),\
 **Solution to Hard Test** : [HardTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/hard_test.md)
