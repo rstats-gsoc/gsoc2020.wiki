@@ -16,7 +16,7 @@ The primary goal of this project is to improve the performance of the the owl pa
 
 * setup a test suite for benchmarking numerical solvers for solving SLOPE
   as a stand-alone R package using RcppArmadillo
-* implement solvers for logistic regression, poisson regression, and
+* implement solvers (in the test suite) for logistic regression, poisson regression, and
   multinomial regression, at the minimum including FISTA, ADMM,
   and proximal Newton
 * compare solvers using the test suite
