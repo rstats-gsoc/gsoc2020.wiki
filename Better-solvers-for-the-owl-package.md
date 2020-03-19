@@ -46,11 +46,8 @@ The primary goal of this project is to improve the performance of the the owl pa
 
 ## Expected impact
 
-SLOPE is a useful model that is gaining interest in the
-statistical community. The owl package features the currently most
-efficient implementation for this method, but it is slow when it comes
-to handling correlated predictors since several of the models use
-FISTA to solve the problem.
+SLOPE is a promising method for model selection in a high-dimensional setting, that is gaining interest in the
+statistical community. Since the discoveries are relatively new we expect a much larger usage in the future. A mayor bottle neck, at the moment, for wider applicability of the method is the availability of computationally efficiency packages. The owl package features the currently most efficient implementation for this method, but it is slow when it comes to handling correlated predictors since several of the models use FISTA to solve the problem.
 
 ## Mentors
 
