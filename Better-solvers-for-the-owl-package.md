@@ -2,7 +2,7 @@
 
 The [owl package](https://CRAN.R-project.org/package=owl) provides efficient implementations for Sorted L-One Penalized Estimation (SLOPE): generalized linear models regularized with the sorted L1-norm (Bogdan et al. (2015) <https://doi.org/10/gfgwzt>).
 
-SLOPE is an extension of the lasso that gracefully handles heavily correlated predictors, which makes it a very attractive option for high-dimensional designs with with correlated predictors.
+SLOPE is an extension of the lasso that gracefully handles heavily correlated predictors, which makes it a very attractive option for high-dimensional designs with with correlated predictors. Because the penalty term in SLOPE is non-separable and requires a p log(p) sorting operation, however, implementation of SLOPE are typically considerably slower than those for the lasso. It is, for instance, (probably?) not possible to implement coordinate descent in an efficient manner for SLOPE.
 
 ## Related work
 
