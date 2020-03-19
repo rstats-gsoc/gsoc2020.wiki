@@ -153,7 +153,8 @@ the tests below.
     [CRAN](https://CRAN.R-project.org/package=rflights). He has been a
     Google Code-in 2019 mentor.
 
-2.  
+2.  EVALUATING SIDESHOW MENTOR: Mr. Mauricio "Pachá" Vargas Sepúlveda - was the creator of the rco package during the GSoC 2019 project. He has industry-class knowledge of R, Shiny and relational databases. He has been working with the R language for more than five years, and he has several R packages developed, with some of them published on rOpenSci <3 and CRAN with R Consortium funding in some of them.
+
 ## Tests
 
 Students, please do one or more of the following tests before contacting
