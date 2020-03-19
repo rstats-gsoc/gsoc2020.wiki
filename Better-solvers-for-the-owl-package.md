@@ -6,7 +6,19 @@ SLOPE is an extension of the lasso that gracefully handles heavily correlated pr
 
 ## Related work
 
-The [SLOPE package](https://CRAN.R-project.org/package=SLOPE) also implements SLOPE, but only for OLS and dense input.
+### Software
+
+* The [SLOPE package](https://CRAN.R-project.org/package=SLOPE) also implements SLOPE, but only for OLS and dense input.
+* [PNOPT](https://github.com/yuekai/pnopt) is a matlab implementation of a (quasi) proximal Newton solver
+* [stanford.edu/~boyd/admm.html](https://stanford.edu/~boyd/admm.html) features several implementations of matlab and C implementations of ADMM.
+* <https://github.com/yixuan/ADMM> feature extremely efficient ADMM implementations for lasso and other objectives using Eigen
+
+### Literature
+
+* Bogdan, M., van den Berg, E., Sabatti, C., Su, W., & Candès, E. J. (2015). SLOPE -- adaptive variable selection via convex optimization. The Annals of Applied Statistics, 9(3), 1103–1140. https://doi.org/10/gfgwzt
+* Zeng, X., & Figueiredo, M. A. T. (2014). The atomic norm formulation of OSCAR regularization with application to the Frank-Wolfe algorithm. 2014 22nd European Signal Processing Conference (EUSIPCO), 780–784. https://ieeexplore.ieee.org/document/6952255
+* Lee, J. D., Sun, Y., & Saunders, M. A. (2014). Proximal Newton-type methods for minimizing composite functions. ArXiv:1206.1623 [Cs, Math, Stat]. http://arxiv.org/abs/1206.1623
+* Boyd, S. (2010). Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers. Foundations and Trends® in Machine Learning, 3(1), 1–122. https://doi.org/10.1561/2200000016
 
 ## Details of your coding project
 
