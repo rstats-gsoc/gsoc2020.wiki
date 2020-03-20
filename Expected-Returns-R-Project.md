@@ -218,7 +218,12 @@ the development of the package, the various tasks and deadlines will be managed 
 
 ## Mentors
 
-Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, and Peter Carl.
+Students, please contact mentors below after completing at least one of the tests below
+
+- EVALUATING MENTOR [Prof. Brian Peterson](https://www.linkedin.com/in/briangpeterson/)
+- [Prof. Justin M. Shea](https://www.linkedin.com/in/justinmshea/)
+- [Erol Biceroglu](https://www.linkedin.com/in/erolbiceroglu/)
+- [Peter Carl](https://www.linkedin.com/in/peter-carl-59160/)
 
 ## Tests
 
