@@ -1,4 +1,3 @@
-# GSoC-2020-Expected-Returns-Ilmanen
 
 ## Background
 
