@@ -222,8 +222,8 @@ Students, please contact mentors below after completing at least one of the test
 
 - EVALUATING MENTOR [Prof. Brian Peterson](https://www.linkedin.com/in/briangpeterson/)
 - [Prof. Justin M. Shea](https://www.linkedin.com/in/justinmshea/)
-- [Erol Biceroglu](https://www.linkedin.com/in/erolbiceroglu/)
-- [Peter Carl](https://www.linkedin.com/in/peter-carl-59160/)
+- [Erol Biceroglu, Senior Investment Policy Analyst](https://www.linkedin.com/in/erolbiceroglu/)
+- [Peter Carl, Portfolio Manager](https://www.linkedin.com/in/peter-carl-59160/)
 
 ## Tests
 
