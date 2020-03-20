@@ -235,7 +235,13 @@ In addition to the test above, applicants should demonstrate that they have:
 
 ## Solutions of tests
 
-Students, please send the results of your tests to your mentors.
+Students, please send the results of your tests to the mentors.
+
+## Note on Proposals
+
+Students should propose a realistic project plan. Quality is more important than quantity, so your proposal may  not contain all sections or targeted functionality.
+
+student should propose a realistic project plan which may not contain all the targeted functionality, quality is more important than quantity
 
 ## References
 
