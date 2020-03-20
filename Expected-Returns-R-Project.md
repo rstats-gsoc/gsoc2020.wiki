@@ -241,8 +241,6 @@ Students, please send the results of your tests to the mentors.
 
 Students should propose a realistic project plan. Quality is more important than quantity, so your proposal may  not contain all sections or targeted functionality.
 
-student should propose a realistic project plan which may not contain all the targeted functionality, quality is more important than quantity
-
 ## References
 
 [Ilmanen, Anti. 2011. “Expected Returns.” John Wiley & Sons Ltd. ISBN: 978-1-119-99072-7](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727)
