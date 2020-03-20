@@ -23,7 +23,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[mcmcse: updates, cleanup, and efficiency]] | Potential student  | Dootika Vats, James Flegal| C++            |
 | [[A comparative study of uniform high dimensional samplers]] | Potential student | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R           |
 | [[Better solvers for the owl package]] | Potential student | Johan Larsson, Jonas Wallin | C++            |
-| [[Expected Returns: Active Portfolio Diversification Project]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, and Peter Carl | R            |
+| [[Expected Returns R Project]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, and Peter Carl | R            |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
