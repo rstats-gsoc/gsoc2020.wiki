@@ -37,8 +37,15 @@ There are a few packages that one may use instead of hyperSpec, but they are les
 
 ## Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+There are several possibility from which the student can choose:
+
+- move file import functions out of **hyperSpec** into new packages
+  and possibly implement import filters for new file formats
+- foritfy hyperSpec so that it integrates well with **tidyverse** (**dplyr**, **magrittr**)
+- provide spectroscopy-related functionality, i.e. integration with **baseline** and **EMSC**
+- provide integration with **matrixStats**
+
+As this is quite modular, different parts can also be combined.
 
 ## Expected impact
 
@@ -73,7 +80,7 @@ Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://githu
 
 ### very hard
 
-- set up a github repo and a package skeleton and copy a hyperspec qplot function 
+- set up a github repo and a package skeleton and copy a hyperspec qplot function into the new package. Write one  unit test.
 - set up a github repo and a package skeleton and copy file import code, test files and if available also unit test code for one particular file format into the new package. Write one (additional) unit test.
 
 ## Solutions of tests
