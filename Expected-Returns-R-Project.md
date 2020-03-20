@@ -220,8 +220,8 @@ the development of the package, the various tasks and deadlines will be managed 
 
 Students, please contact mentors below after completing at least one of the tests below
 
-- EVALUATING MENTOR [Prof. Brian Peterson](https://www.linkedin.com/in/briangpeterson/)
-- [Prof. Justin M. Shea](https://www.linkedin.com/in/justinmshea/)
+- EVALUATING MENTOR [Prof. Justin M. Shea](https://www.linkedin.com/in/justinmshea/)
+- [Prof. Brian Peterson](https://www.linkedin.com/in/briangpeterson/)
 - [Erol Biceroglu, Senior Investment Policy Analyst](https://www.linkedin.com/in/erolbiceroglu/)
 - [Peter Carl, Portfolio Manager](https://www.linkedin.com/in/peter-carl-59160/)
 
