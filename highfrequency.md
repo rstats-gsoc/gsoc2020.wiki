@@ -31,12 +31,15 @@ There is the HighFreq package that provides some functionality to aggregate trad
 
 One simulation method could be that of (Bollerslev, Patton, Quaedvlieg (2015). Exploiting the errors: A simple approach for improved volatility forecasting (Appendix))
 
-
-
-
-
 * Fixing bugs
   * Some bug
+
+
+**Optional:**
+ * Implement multivariate extension to the HAR model function. (I'll find reference later)
+
+
+
 
 
 ## Expected impact
