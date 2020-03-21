@@ -37,7 +37,7 @@ One simulation method could be that of (Bollerslev, Patton, Quaedvlieg (2015). E
 
 **Optional:**
  * Implement multivariate extension to the HAR model function. (I'll find reference later)
-
+ * The refreshTime function is quite slow, I would like to improve the speed of this if time permits.
 
 
 
