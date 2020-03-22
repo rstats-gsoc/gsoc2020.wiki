@@ -242,6 +242,8 @@ In addition to the test above, applicants should demonstrate that they have:
 
 Students, please send the results of your tests to the mentors.
 
+Anshul Goel  [Complete Solution](https://github.com/anshul96go/Expected-Return-R-Project)
+
 ## Note on Proposals
 
 Students should propose a realistic project plan. Quality is more important than quantity, so your proposal may  not contain all sections or targeted functionality.
