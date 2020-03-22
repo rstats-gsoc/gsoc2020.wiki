@@ -242,7 +242,7 @@ In addition to the test above, applicants should demonstrate that they have:
 
 Students, please send the results of your tests to the mentors.
 
-Anshul Goel  [Complete Solution](https://github.com/anshul96go/Expected-Return-R-Project)
+[Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/)  [Complete Solution](https://github.com/anshul96go/Expected-Return-R-Project)
 
 ## Note on Proposals
 
