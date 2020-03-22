@@ -240,10 +240,10 @@ In addition to the test above, applicants should demonstrate that they have:
 
 ## Solutions of tests
 
-Students, please email the results of your tests to your mentors.
-Brian Peterson: brian@braverock.com
-Justin M. Shea: jshea@roosevelt.edu
-Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca
+Students, please email the results of your tests to your mentors.  
+Brian Peterson: brian@braverock.com  
+Justin M. Shea: jshea@roosevelt.edu  
+Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca  
 
 ## Note on Proposals
 
