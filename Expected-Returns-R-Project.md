@@ -240,9 +240,10 @@ In addition to the test above, applicants should demonstrate that they have:
 
 ## Solutions of tests
 
-Students, please send the results of your tests to the mentors.
-
-[Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/)  [Complete Solution](https://github.com/anshul96go/Expected-Return-R-Project)
+Students, please email the results of your tests to your mentors.
+Brian Peterson: brian@braverock.com
+Justin M. Shea: jshea@roosevelt.edu
+Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca
 
 ## Note on Proposals
 
