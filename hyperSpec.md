@@ -64,6 +64,8 @@ Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://githu
 
 ## Tests
 
+**Please contact us, if you are stuck with your task. These tests are unlike an exam in that there is no penalty to communicating with us mentors: on the contrary, good communication is one of the key aspects of a good Summer of Code.**
+
 ### easy
 
 - install **hyperSpec**, **covr** and **lintr** from CRAN and **[hyperSpec.tidyverse](https://github.com/cbeleites/hyperSpec.tidyverse)** from github.  
