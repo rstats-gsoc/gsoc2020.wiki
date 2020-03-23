@@ -7,23 +7,23 @@ Package [**hyperSpec**](https://github.com/cbeleites/hyperSpec) provides "infras
  - functions that allow seamless or almost seamless use of **hyperSpec** objects with models as `pls::plsr()`, `MASS::lda()` etc.
  - arithmetic functions that allow typical preprocessing done with spectra such as intensity normalization.
 
-Over the years, some parts of **hyperSpec** have seen a steady growth, in particular in the file import functions. Unfortunately, this has lead to **hyperSpec** having many dependencies as well as a large base of test data (i.e. spectra files in a wide variety of proprietary [often binary] file formats), making **hyperSpec** not as easy to maintain as it could and should be:
+Over the years, some parts of **hyperSpec** have seen a steady growth, in particular the file import functions. Unfortunately, this has lead to **hyperSpec** having many dependencies as well as a large base of test data (i.e. spectra files in a wide variety of proprietary [often binary] file formats), making **hyperSpec** not as easy to maintain as it could and should be:
 
 - we had to switch to `git-lfs` for the test files as the git repo became too large - this causes a steep learning curve for potential contributors.
 - File import tests and related vignettes are built offline, and not checked on CRAN. 
 - Having a large number of dependencies makes **hyperSpec** vulnerable:  
-we recently had a situation where a test on CRAN failed and as we were fixing this and getting ready to submit an update to CRAN, a dependency for some file import function became orphaned. We could not submit a fix for the first issue as long as the second was not fixed. Checking with our users that the proposed change in the dependency would not break their code took a while, so **hyperSpec** was archived on CRAN (thrown out) for some week. It would have been easily possible to deal with each of the two issues separately within the time frame granted by CRAN - but the combination caused a "lock down".
+We recently had a situation where a test on CRAN failed and as we were fixing this and getting ready to submit an update to CRAN, a dependency for a file import function became orphaned. We could not submit a fix for the first issue as long as the second was not fixed. Checking with our users that the proposed change in the dependency would not break their code took a while, so **hyperSpec** was archived on CRAN (thrown out) for some weeks. It would have been easily possible to deal with each of the two issues separately within the time frame granted by CRAN - but the combination caused a "lock down".
 
 The aim of this GSoC proposal is three-fold:
 
-1. making **hyperSpec** easier to maintain by outsourcing e.g. file import functionality into specialized small packages
-2. shielding **hyperSpec** against breaking due to changes in a dependency
-2. provide better integration with other relevant existing packages with "bridging" packages.
+1. Making **hyperSpec** easier to maintain by outsourcing e.g. file import functionality into specialized small packages.
+2. Shielding **hyperSpec** against breaking due to changes in a dependency.
+2. Provide better integration with other relevant existing packages with "bridging" packages.
 
 
 ## Related work
 
-These are not packages one would consider to use instead of **hyperSpec**, we'd like to use them together with **hyperSpec**:
+We'd like to better integrate some of the following packages with **hyperSpec**:
 
 - Packages providing preprocessing for spectra: [**baseline**](https://CRAN.R-project.org/package=baseline) and [**EMSC**](https://CRAN.R-project.org/package=EMSC)  
   Claudia has contact to their creator/maintainer Kristian.
@@ -37,53 +37,53 @@ There are a few packages that one may use instead of hyperSpec, but they are les
 
 ## Details of your coding project
 
-There are several possibility from which the student can choose:
+There are several possibilities from which the student can choose:
 
-- move file import functions out of **hyperSpec** into new packages
-  and possibly implement import filters for new file formats
-- foritfy hyperSpec so that it integrates well with **tidyverse** (**dplyr**, **magrittr**)
-- provide spectroscopy-related functionality, i.e. integration with **baseline** and **EMSC**
-- provide integration with **matrixStats**
+- Move file import functions out of **hyperSpec** into new packages
+  and possibly implement import filters for new file formats.
+- Foritfy hyperSpec so that it integrates well with **tidyverse** (**dplyr**, **magrittr**).
+- Provide spectroscopy-related functionality, i.e. integration with **baseline** and **EMSC**
+- Provide integration with **matrixStats**
 
 As this is quite modular, different parts can also be combined.
 
 ## Expected impact
 
-This project should produce several *small* packages which provide two enhancements to the community:
+This project should produce several *small* packages which provide two enhancements to the spectroscopy community:
 
-- The small packages are easier to maintain than one big **hyperSpec** with lots of dependencies: they "shield" hyperSpec from dependencies.
+- The small packages are easier to maintain than one big **hyperSpec** with lots of dependencies: they "shield" hyperSpec from dependency changes.
 - Enhanced functionality for packages that "bridge" **hyperSpec** with other packages such as **baseline** or **EMSC**.
 
 ## Mentors
 
 Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://github.com/cbeleites/hyperSpec/issues/99) after completing at least one of the tests below. 
 
-- Claudia Beleites <claudia.beleites@chemometrix.gmbh> EVALUATING, creator of **hyperSpec**, mentored with R/GSoC several times 
-- Bryan Hanson, creator of **readJDX** and **Chemospec**, mentored with R/GSoC several times  (incl. together with Claudia)
+- Claudia Beleites <claudia.beleites@chemometrix.gmbh> creator of **hyperSpec**, mentored with R/GSoC several times 
+- Bryan Hanson, EVALUATING, creator of **readJDX** and **Chemospec**, mentored with R/GSoC several times  (incl. together with Claudia)
 - Roman Kiselev contributor to **hyperSpec**, also python expert.
 
 ## Tests
 
-**Please contact us, if you are stuck with your task. These tests are unlike an exam in that there is no penalty to communicating with us mentors: on the contrary, good communication is one of the key aspects of a good Summer of Code.**
+**Please contact us if you are stuck with your task. These tests are unlike an exam in that there is no penalty to communicating with us mentors: on the contrary, good communication is one of the key aspects of a good Google Summer of Code.**
 
-### easy
+### Easy
 
-- install **hyperSpec**, **covr** and **lintr** from CRAN and **[hyperSpec.tidyverse](https://github.com/cbeleites/hyperSpec.tidyverse)** from github.  
+- Install **hyperSpec**, **covr** and **lintr** from CRAN and **[hyperSpec.tidyverse](https://github.com/cbeleites/hyperSpec.tidyverse)** from github.  
 
-### medium
+### Medium
 
-- fork **hyperSpec** from github, use **lintr** to standardize code formatting, and submit a pull request with the improved code.
+- Fork **hyperSpec** from github, use **lintr** to standardize code formatting, and submit a pull request with the improved code.
 
-### hard
+### Hard
 
 - **[hyperSpec.tidyverse](https://github.com/cbeleites/hyperSpec.tidyverse)** has some issues marked as good first issue. Note in the issue thread that you'll tackle this, fork the repo and write code, documentation, unit test and a brief explanation how to use this in the vignette and submit a pull request. 
 
-- fork **hyperSpec** from github, use **covr** to find some function that does not yet have unit tests and write a unit test for one of these functions. Both **hyperSpec** and **hyperSpec.tidyverse** have their unittests in the .R files after the respective function definition, using a custom function `test<-` to attach them to the function in question. Unit tests for file import functions count as very hard, see below - but for other functions the testing can be done without the need to set up `make` etc.
+- Fork **hyperSpec** from github, use **covr** to find some function that does not yet have unit tests and write a unit test for one of these functions. Both **hyperSpec** and **hyperSpec.tidyverse** have their unittests in the .R files after the respective function definition, using a custom function `test<-` to attach them to the function in question. Unit tests for file import functions count as very hard, see below - but for other functions the testing can be done without the need to set up `make` etc.
 
-### very hard
+### Very hard
 
-- set up a github repo and a package skeleton and copy a hyperspec qplot function into the new package. Write one  unit test.
-- set up a github repo and a package skeleton and copy file import code, test files and if available also unit test code for one particular file format into the new package. Write one (additional) unit test.
+- Set up a github repo and a package skeleton and copy a hyperspec qplot function into the new package. Write one  unit test.
+- Set up a github repo and a package skeleton and copy file import code, test files and if available also unit test code for one particular file format into the new package. Write one (additional) unit test.
 
 ## Solutions of tests
 
