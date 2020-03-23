@@ -238,7 +238,7 @@ In addition to the test above, applicants should demonstrate that they have:
 * Experience with GitHub  
 * code for the `Expected Returns` project will be released under the [Affero Gnu Public License](https://www.gnu.org/licenses/agpl-3.0.en.html)
 
-## Solutions of tests
+## Submitting solutions to tests
 
 Students, please email the results of your tests to the mentors and add a link to your profile or website below. 
 Brian Peterson: brian@braverock.com  
