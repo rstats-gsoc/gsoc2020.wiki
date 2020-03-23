@@ -245,6 +245,7 @@ Brian Peterson: brian@braverock.com
 Justin M. Shea: jshea@roosevelt.edu  
 Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca  
 
+**Prospective Students:**
 [Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/)
 
 ## Note on Proposals
