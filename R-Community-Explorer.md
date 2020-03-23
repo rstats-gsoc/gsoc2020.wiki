@@ -57,6 +57,7 @@ EVALUATING MENTOR: Ben Ubah (ubah.ben22@gmail.com) is the primary maintainer of 
 
 SECOND MENTOR: Rick Pack (rickeyhp@gmail.com) is a contributor to R Community Explorer, past mentor for this project and a data scientist at LabCorp
 
+THIRD MENTOR: Gergely Daroczi <daroczig@rapporter.net> is the author of eg pander, AWR, botor and logger packages. He is a Director of Data Ops at System1, and the organizer of the Budapest Users of R Network, a satRday in 2016 and the European R Users Meeting 2018.
 
 # Tests
 
