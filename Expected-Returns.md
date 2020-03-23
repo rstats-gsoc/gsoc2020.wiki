@@ -246,7 +246,7 @@ Justin M. Shea: jshea@roosevelt.edu
 Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca  
 
 **Prospective Students:**
-[Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/) [David Carey](https://www.linkedin.com/in/david-carey-54bbab188)
+[Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/), [David Carey](https://www.linkedin.com/in/david-carey-54bbab188)
 
 ## Note on Proposals
 
