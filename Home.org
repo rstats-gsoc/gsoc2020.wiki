@@ -26,7 +26,7 @@ See: [[table of proposed coding projects]]
 
 ** Status and Timeline
 
-Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]:
+Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]: (Dates have been updated in accordance with the shifted schedule)
 
 | When   | What                  |
 |--------+-----------------------|
@@ -35,9 +35,9 @@ Selected events from the [[https://developers.google.com/open-source/gsoc/timeli
 | May 4  | Accepted students/projects announced |
 | May 4 - 31 | Community bonding period |
 | June 1 - Aug 31 | Student coding period |
-| July 3 | Phase 1 evals         |
-| July 31 | Phase 2 evals         |
-| Aug 31 | Students submit code  |
-| Sept 7 | Final evals           |
+| June 29 - July 3 | Phase 1 evals         |
+| July 27 - July 31 | Phase 2 evals         |
+| Aug 24-31 | Students submit project along with final evaluation of their mentor(s) |
+| Sept 7 | Mentors submit final evaluations of students  |
 | Sept 8 | Passing students/projects announced |
 
