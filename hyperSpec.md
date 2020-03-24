@@ -90,3 +90,4 @@ Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://githu
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 ### Massina Eloundou, [Github profile](https://github.com/mtek-zeus/gsoc2020), [Solution](https://github.com/mtek-zeus/gsoc2020)
+### Vishesh Tripathi,[Github Profile](https://github.com/12VISHESH), [Solution](https://github.com/12VISHESH/hperSpec_task)
