@@ -91,4 +91,4 @@ Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 ### 1. Massina Eloundou, [Github profile](https://github.com/mtek-zeus/gsoc2020), [Solution](https://github.com/mtek-zeus/gsoc2020)
 ### 2. Vishesh Tripathi,[Github Profile](https://github.com/12VISHESH), [Solution](https://github.com/12VISHESH/hperSpec_task)
-### 3. Martynas Jočys,[Github Profile](https://github.com/Martis6), [Solution](https://github.com/Martis6/hyperSpec_gsoc2020)
+### 3. Martynas Jočys, [Github Profile](https://github.com/Martis6), [Solution](https://github.com/Martis6/hyperSpec_gsoc2020)
