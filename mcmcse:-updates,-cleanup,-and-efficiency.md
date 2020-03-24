@@ -46,3 +46,4 @@ Students, please post a link to your test results here.
 [Test Results](https://github.com/MeetDarkPow/GSOC-2020)
 - Kushagra Gupta, [GitHub profile](http://github.com/kushagragpt99), [Test results](https://github.com/kushagragpt99/GSoC_mcmcse_tests_2020)
 - Sonali Sharma, [GitHub profile](http://github.com/sonali2105), [Test results](https://github.com/sonali2105/GSOC_MCMCSE_TASK)
+- Prateek Varshney, [Github Profile](https://github.com/pvarshney1729), [Test results](https://github.com/pvarshney1729/GSoC2020_mcmcse_tests_solutions)
