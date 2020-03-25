@@ -87,15 +87,15 @@ the UCSC database.
 Students, please contact mentors below after completing at least one
 of the tests below.
 
+- EVALUATING MENTOR: [Micheal Lawrence](https://github.com/lawremi) <michafla@gene.com>
+  is a member of R-core and the author of R package
+  [rtracklayer](https://github.com/lawremi/rtracklayer), which will
+  be extended by these projects.
 - [Toby Hocking](https://github.com/tdhock)
   <toby.hocking@r-project.org> is the author of R package
   [PeakSegPipeline](https://github.com/tdhock/PeakSegPipeline) which
   has code for generating track hubs, and currently relies on the
   bedToBigBed command line program for creating bigBed files.
-- [Micheal Lawrence](https://github.com/lawremi) <michafla@gene.com>
-  is a member of R-core and the author of R package
-  [rtracklayer](https://github.com/lawremi/rtracklayer), which will
-  be extended by these projects.
 
 ## Tests
 
