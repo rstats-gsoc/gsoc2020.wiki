@@ -57,9 +57,9 @@ This project should produce several *small* packages which provide two enhanceme
 
 Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://github.com/cbeleites/hyperSpec/issues/99) after completing at least one of the tests below. 
 
-- **Claudia Beleites** <claudia.beleites@chemometrix.gmbh> - creator of **hyperSpec**, chemist/spectroscopist, mentored with R/GSoC several times 
-- **Bryan Hanson**, EVALUATING, creator of **readJDX** and **Chemospec**, mentored with R/GSoC several times  (incl. together with Claudia)
-- **Roman Kiselev** <roman.kiselev@stjude.org> - contributor to **hyperSpec**, engineer/spectroscopist, also Python expert.
+- [Claudia Beleites](https://github.com/cbeleites) <claudia.beleites@chemometrix.gmbh> - creator of **hyperSpec**, chemist/spectroscopist, mentored with R/GSoC several times 
+- [Bryan Hanson](https://github.com/bryanhanson), EVALUATING, creator of **readJDX** and **Chemospec**, mentored with R/GSoC several times  (incl. together with Claudia)
+- [Roman Kiselev](https://github.com/ximeg) <roman.kiselev@stjude.org> - contributor to **hyperSpec**, engineer/spectroscopist, also Python expert.
 
 ## Tests
 
