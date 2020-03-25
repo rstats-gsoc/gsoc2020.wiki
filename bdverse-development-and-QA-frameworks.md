@@ -27,7 +27,8 @@ We have identified seven components that need to be developed and integrated wit
 - _Git strategy_: synchronizing the perpetual development and releases of many R packages is challenging; nevertheless, when they have a strict hierarchical dependency architecture. [ Fully embracing Git best practices](https://happygitwithr.com/) is crucial to our sanity (i.e., project longevity). Having a clear, robust, consistent, and well-documented **branching strategy** is most likely the key. We intend to adopt and fine-tune an existing git workflow (e.g., [How to use Git efficiently](https://www.freecodecamp.org/news/how-to-use-git-efficiently-54320a236369/)).
 
 # Skills Required
-R package development, Shiny, Docker, Linux, QA best practices (e.g., testthat, shinytest, CI services, R-hub). Advantage: experience in working with biodiversity data. 
+R package development, Shiny, Docker, Linux, QA best practices (e.g., testthat, shinytest, CI services, R-hub). \
+Advantage: experience in working with biodiversity data. 
 
 # Expected impact
 Developing and implementing a robust QA infrastructure, as challenging as it may be, is not a prerogative but a necessity. This developed framework will ensure that the `bdverse` features are held to a high standard, as these tools play an essential role in a scientific workflow, and after all, it is the quality of data quality tools.
