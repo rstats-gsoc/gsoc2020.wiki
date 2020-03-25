@@ -10,7 +10,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[MCMC for forensic science]] | Potential students | TD Hocking, E Serra| C/C++            |
 | [[re2r back on CRAN]] | Need student | TD Hocking, Q Wenfeng| C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
-| [[Asymptotic complexity testing]]   | Potential students | TD Hocking               |                  |
+| [[Asymptotic complexity testing]]   | Potential students | TD Hocking, N Bokde                |                  |
 | [[Animated interactive ggplots]] | Potential students | TD Hocking, F Khan    | JavaScript       |
 | [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | Potential students | TD Hocking, G Rigaill    | JavaScript       |
