@@ -11,7 +11,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[re2r back on CRAN]] | Need student | TD Hocking, Q Wenfeng| C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
 | [[Asymptotic complexity testing]]   | Potential students | TD Hocking               |                  |
-| [[Animated interactive ggplots]] | need students | TD Hocking, F Khan    | JavaScript       |
+| [[Animated interactive ggplots]] | Potential students | TD Hocking, F Khan    | JavaScript       |
 | [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | Potential students | TD Hocking, G Rigaill    | JavaScript       |
 | [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
