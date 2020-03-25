@@ -21,7 +21,7 @@ Your coding project key tasks are:
 - Establishing collaborations with biodiversity data checks key players (e.g., [TDWG](https://www.tdwg.org/community/bdq/), [Open science lab for biodiversity](https://oscibio.inbo.be/), [OBIS](https://github.com/iobis)).
 
 # Skills Required
-R software engineering; R package development; [TDD](http://rstudio-pubs-static.s3.amazonaws.com/278724_4d8935a2955c49d9934e2113c737e70e.html).
+R software engineering; R package development; [TDD](http://rstudio-pubs-static.s3.amazonaws.com/278724_4d8935a2955c49d9934e2113c737e70e.html). \
 Advantage: experience in working with biodiversity data. 
 
 # Expected impact
