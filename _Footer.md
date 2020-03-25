@@ -1,1 +1,1 @@
-Please refrain from editing this Footer!!
+Please refrain from editing this Footer
