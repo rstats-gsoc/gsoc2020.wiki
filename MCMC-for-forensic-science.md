@@ -2,6 +2,10 @@
 
 Probabilistic genotyping algorithms are used to compute match probabilities in forensic science. But the field is dominated by closed-source proprietary software.
 
+Some examples of other closed-source, proprietary software to compare against:
+- Peak height and size as input: [[https://www.strmix.com/][STRMIX]], [[https://www.sorensonforensics.com/projects/bulletproof-probabilistic-genotyping/][BulletProof]] (free for public use)
+- [[https://www.cybgen.com/products/casework.shtml][TrueAllele]] (takes raw fsa files as input) 
+
 ## Related work
 
 - seqinr::read.abif reads the binary fsa format in which many EPGs are saved.
