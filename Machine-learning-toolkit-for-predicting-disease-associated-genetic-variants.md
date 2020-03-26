@@ -1,6 +1,6 @@
 # Background
 
-Due to the important role of genetic variants in disease onset, it is important to identify these disease-associated genetic variants accurately, which is crucial in precision medicine. However, there is no such R package available. In this GSOC project, we will invite students to tackle this problem by developing a machine learning toolkit consisting of several advanced machine learning algorithms to predict disease-associated genetic variants under my guidance. 
+Due to the crucial role of genetic variants in disease onset, it is important to identify these disease-associated genetic variants accurately. However, there is no such R package available. In this GSOC project, we will invite students to tackle this problem by developing a machine learning toolkit consisting of two core novel machine learning algorithms to predict disease-associated genetic variants. 
 
 
 # Details of your coding project
