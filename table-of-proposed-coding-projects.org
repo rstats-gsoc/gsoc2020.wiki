@@ -29,6 +29,9 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[bdverse's development and QA frameworks]] | needs students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
 | [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |           |
 
+| [[Machine learning toolkit for predicting disease-associated genetic variants
+]] | Student Proposed | Li Chen| |
+
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
 has yet contacted mentors should be listed as 'needs students'.
