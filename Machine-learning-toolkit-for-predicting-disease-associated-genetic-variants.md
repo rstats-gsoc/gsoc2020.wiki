@@ -8,13 +8,13 @@ The purpose of this work is to provide R users with a comprehensive machine lear
 - A weighted ensemble learning framework for predicting disease-associated genetic variants: The model will ensemble multiple score systems for predicting disease-associated genetic variants in a unified framework by developing a constrained penalized optimization algorithm.
 - A transfer learning framework based on convolutional neural network (CNN):  The CNN is powerful when the sample size for a specific disease is small. In this case, CNN will be trained on an experiment-validated large-scale genetic variants  from mixed diseases and  fine-tuned using disease-specific genetic variants.
 
-# Details:
-## A weighted ensemble learning framework:
+# Details
+## A weighted ensemble learning framework
 - Build the probability density functions using precomputed scores from multiple scoring systems via kernel density estimation.
 - Implement constrained penalized optimization algorithm.
 - Design the simulation studies to test the model.
 - Test the model on some real datasets[1,2,3].
-## A transfer learning framework based on convolutional neural network (CNN):
+## A transfer learning framework based on convolutional neural network (CNN)
 - Build a backbone convolutional neural network, which contains an embedding layer with different embedding sizes, 1D / 2D or dilated convolutional layers with different windows sizes and strides, max-pooling layers and fully-connected layers by using TensorFlow for R API. Different optimization methods such as Adam, Rmsprop, and SGD with momentum will be applied and trained separately, and the results will be compared.
 - The backbone CNN will be trained on an experiment-validated large-scale dataset [1] and will be fine-tuned on the different disease-specific datasets [2, 3].
 - Students will also be designing different strategies to fine-tune the CNN (eg. freeze some layers; re-train some layers)
@@ -28,12 +28,12 @@ Li Chen chen61@iu.edu is a tenure-track Assistant Professor of Medicine and a me
 
 # Tests for potential students
 
-## Easy:
+## Easy
 - Can you explain what is the convolutional neural network?
 - Can you explain what is the transfer learning?
 - Can you install TensorFlow in your machine and implement a simple CNN on MNIST by TF estimator API following the official document?
 
-## Medium:
+## Medium
 - What are overfitting?
 - What are L1 and L2 regularization?
 - What should we do if the loss doesn’t converge?
