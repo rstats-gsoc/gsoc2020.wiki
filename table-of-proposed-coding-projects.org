@@ -27,10 +27,12 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Expected Returns]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, and Peter Carl | R            |
 | [[hyperSpec]] | needs students | Claudia Beleites, Bryan Hanson, Roman Kiselev | (python is optional)            |
 | [[bdverse's development and QA frameworks]] | needs students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
-| [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |           |
+| [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |      
 
-| [[Machine learning toolkit for predicting disease-associated genetic variants
-]] | Student Proposed | Li Chen| |
+| [[Machine learning toolkit for predicting disease-associated genetic variants]] | Student Proposed | Li Chen| 
+
+     |
+
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
