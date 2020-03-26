@@ -42,9 +42,9 @@ Li Chen chen61@iu.edu is a tenure-track Assistant Professor of Medicine and a me
 
 
 # Reference 
-G. R. Ritchie, I. Dunham, E. Zeggini, and P. Flicek. Functional annotation of noncoding sequence variants. Nature methods, 11(3):294, 2014.
-Wang, J., Dayem Ullah, A. Z., & Chelala, C. (2018). IW-Scoring: an Integrative Weighted Scoring framework for annotating and prioritizing genetic variations in the noncoding genome. Nucleic acids research, 46(8), e47-e47.
-Chen L, Jin P, Qin ZS (2016). DIVAN: Accurate identification of non-coding disease-specific risk variants based on multi-omics profiles Genome Biology 17:252
+- G. R. Ritchie, I. Dunham, E. Zeggini, and P. Flicek. Functional annotation of noncoding sequence variants. Nature methods, 11(3):294, 2014.
+- Wang, J., Dayem Ullah, A. Z., & Chelala, C. (2018). IW-Scoring: an Integrative Weighted Scoring framework for annotating and prioritizing genetic variations in the noncoding genome. Nucleic acids research, 46(8), e47-e47.
+- Chen L, Jin P, Qin ZS (2016). DIVAN: Accurate identification of non-coding disease-specific risk variants based on multi-omics profiles Genome Biology 17:252
 
 
 # Solutions of tests
