@@ -29,7 +29,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[bdverse's development and QA frameworks]] | needs students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
 | [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |      
 
-| [[Machine learning toolkit for predicting disease-associated genetic variants]] | Student Proposed | Li Chen| 
+| [[Machine learning toolkit for predicting disease-associated genetic variants]] | Student Proposed | Li Chen| R & python |
 
      |
 
