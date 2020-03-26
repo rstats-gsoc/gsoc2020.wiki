@@ -57,8 +57,8 @@ This project will produce a public web application which will be used by researc
 Contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is an author of gfpop and other packages for optimal changepoint detection, and GSOC mentor since 2013.
-- Guillem Rigaill<guillem.rigaill@inrae.fr> is an expert in optimal changepoint algos.
+- EVALUATING MENTOR: Guillem Rigaill<guillem.rigaill@inrae.fr> is an expert in optimal changepoint algos.
+- Toby Hocking <toby.hocking@r-project.org> is an author of gfpop and other packages for optimal changepoint detection, and GSOC mentor since 2013.
 
 ## Tests
 
