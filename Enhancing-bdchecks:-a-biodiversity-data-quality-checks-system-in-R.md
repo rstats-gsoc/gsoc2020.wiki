@@ -46,3 +46,4 @@ Students, please do one or more of the following tests before contacting the men
 # Solutions of tests
 Students, please post here a GitHub link to your test solutions in the format: 
 1. Name - Email - University - Link to solutions
+1. Rudra Patil - rudrapatil1@gmail.com - Vellore Institute of Technology (VIT) - https://github.com/Rudra-Patil/Gsoc-2020-Enhancing-bdchecks
