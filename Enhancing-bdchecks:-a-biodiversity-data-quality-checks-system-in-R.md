@@ -47,5 +47,5 @@ Students, please do one or more of the following tests before contacting the men
 Students, please post here a GitHub link to your test solutions in the format: 
 1. Name - Email - University - Link to solutions
 1. Rudra Patil - rudrapatil1@gmail.com - Vellore Institute of Technology (VIT) - https://github.com/Rudra-Patil/Gsoc-2020-Enhancing-bdchecks
-2. Aakash Khandelwal - aakashkhandelwal3021@gmail.com - Indian Institue of Technology Kanpur - https://github.com/Zupiter/GSOC2020_R_Enhancing_bdchecks
+2. Aakash Khandelwal - aakashkhandelwal3021@gmail.com - Indian Institute of Technology Kanpur - https://github.com/Zupiter/GSOC2020_R_Enhancing_bdchecks
 3. Martynas Jočys - martjocys@gmail.com - Vilnius University (VU) - [Solutions](https://github.com/Martis6/bdchecks_gsoc)
