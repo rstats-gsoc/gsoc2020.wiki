@@ -3,6 +3,7 @@
 In 2019, two GSOC projects were conducted to benchmark neural network packages available on CRAN. 
    https://summerofcode.withgoogle.com/projects/#6319761942642688 
    https://summerofcode.withgoogle.com/projects/#5795523770974208
+
 An initial list was prepared with 69 R packages having the “neural network” keyword either in the package title or in the package description: AMORE, ANN2, appnn, autoencoder, automl, BNN, brnn, Buddle, CaDENCE, cld2, cld3, condmixt, DALEX2, DamiaNN, deepnet, deepNN, DNMF, elmNNRcpp, ELMR, EnsembleBase, evclass, gamlss.add, gcForest, GMDH, GMDH2, GMDHreg, grnn, h2o, hybridEnsemble, isingLenzMC, keras, kerasformula, kerasR, leabRa, learNN, LilRhino, monmlp, neural, neuralnet, NeuralNetTools, NlinTS, nnet, nnetpredint, nnfor, onnx, OptimClassifier, OSTSC, pnn, predictoR, qrnn, QuantumOps, quarrint, radiant.model, rasclass, rcane, rminer, rnn, RSNNS, ruta, simpleNeural, snnR, softmaxreg, spnn, TeachNet, tensorflow, tfestimators, trackdem, TrafficBDE, tsensembler, validann.
 This list was then reduced as we focused on neural networks for regression purpose. The awarded students developed files and tested 49 algorithms among 29 packages: AMORE, ANN2, automl, brnn, CaDENCE, deepnet, elmNNRcpp, ELMR, h2o, keras, MachineShop, minpack.lm, monmlp, neural, neuralnet, nlsr, nnet, qrnn, radiant.model, rcane, rminer, RSNNS, simpleNeural, snnR. The other packages were discarded because they are dedicated to classification, to convolutional networks or to other specialized topics unrelated with regression.
 The 49 packages::algorithms were tested on 12 datasets provided by the mentors with different levels of difficulty. The metrics used to rank the algorithms were the root mean square error (RMSE) and the calculation duration. A summary table was obtained. For all algorithms and datasets, some X-Yobs+Ycalc figures (univariate datasets) or Yobs-Ycalc figures (multivariate datasets) were produced to display the result of the regression.
@@ -51,8 +52,11 @@ Students, please contact mentors below after completing the tests below.
 ## Tests
 
 Students, please do one or more of the following tests before contacting the mentors above.
+
 •	Use the code published in GOSC 2019 on a few datasets and comment the results. 
+
 •	Have you ever contributed to an R package? if yes, which one?
+
 •	Have you ever contributed to a published article? if yes, which one?
 
 
