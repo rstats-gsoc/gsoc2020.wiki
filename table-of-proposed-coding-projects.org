@@ -22,6 +22,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[rsqliteadmin : sqlite admin tool in R shiny]] | Potential students | Vijay Barve, Thiloshon Nagarajah, Narayani Barve | |
 | [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Narayani Barve, Vijay Barve, A. Townsend Peterson| |
 | [[mcmcse: updates, cleanup, and efficiency]] | Potential student  | Dootika Vats, James Flegal| C++            |
+| [[Validation of NN packages]] | Potential student  | Patrice Kiener, Christophe Dutang, John Nash| R            |
 | [[A comparative study of uniform high dimensional samplers]] | Potential student | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R           |
 | [[Better solvers for the SLOPE package]] | Potential student | Johan Larsson, Jonas Wallin | C++            |
 | [[Expected Returns]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, and Peter Carl | R            |
