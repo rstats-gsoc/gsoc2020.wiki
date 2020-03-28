@@ -56,4 +56,4 @@ Students, please do one or more of the following tests before contacting the men
 # Solutions of tests
 Students, please post here a GitHub link to your test solutions in the format:
 1. Name - Email - University - Link to solutions
-1. [Sunny Dhoke](https://github.com/sunn-e) - sunnydhoke22[at]gmail[dot]com - [Indian Instititue Of Information Technology, Nagpur,India ](https://www.iiitn.ac.in) - [Solution(Easy Test)](https://github.com/sunn-e/bdutilities/tree/sunn-e-UnitTests-GSoC-Task) - [Solution(Hard Test/CI)](https://docs.google.com/document/d/1oziaJD2Z82j-nrvXQqVs7KWIT4c9D0ldyMDQmb7G9js/edit?usp=sharing) 
+1. [Sunny Dhoke](https://github.com/sunn-e) - sunnydhoke22[at]gmail[dot]com - [Indian Instititue Of Information Technology, Nagpur,India ](https://www.iiitn.ac.in) - [Solution(Easy Test)](https://github.com/sunn-e/bdutilities/tree/sunn-e-UnitTests-GSoC-Task) - [Solution(Hard Test/CI)- DOC](https://docs.google.com/document/d/1oziaJD2Z82j-nrvXQqVs7KWIT4c9D0ldyMDQmb7G9js/edit?usp=sharing) - [Solution(Hard Test/CI)- DashBoard](https://github.com/sunn-e/flex-dashboard-test)
