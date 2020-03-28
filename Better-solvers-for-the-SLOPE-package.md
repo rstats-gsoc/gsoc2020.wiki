@@ -70,3 +70,4 @@ contacting the mentors above.
 
 Students, please post a link to your test results here.
 - Akarsh Goyal, [Github Profile](https://github.com/straw-boy) , [Test Results](https://github.com/straw-boy/RStats_GSoC_tests)
+- Aleksandra Steiner, [Easy test result](https://github.com/AleksandraSteiner/GSoC)
