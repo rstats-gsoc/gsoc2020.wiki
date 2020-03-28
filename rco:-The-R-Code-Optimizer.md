@@ -181,7 +181,7 @@ repository.
 
 Students, please post a link to your test results here.
 
-  - Rahul Saxena &nbsp; [Github_Profile](https://github.com/hinduBale)  &nbsp; [Solutions](https://github.com/hinduBale/rco_test) &nbsp;[PR_1 for Column extraction](https://github.com/jcrodriguez1989/rco/pull/147)  &nbsp;[PR_2 for Value Extraction](https://github.com/jcrodriguez1989/rco/pull/149)
+  - Rahul Saxena &nbsp; [Github_Profile](https://github.com/hinduBale)  &nbsp; [Solutions](https://github.com/hinduBale/rco_test) &nbsp;[PR_1 for Column extraction *OLD*](https://github.com/jcrodriguez1989/rco/pull/147)  &nbsp;[PR_1 for Column extraction *NEW*](https://github.com/jcrodriguez1989/rco/pull/152) &nbsp; [PR_2 for Value Extraction](https://github.com/jcrodriguez1989/rco/pull/149)
 
 ## References
 
