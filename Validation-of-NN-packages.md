@@ -2,8 +2,8 @@
 
 In 2019, two GSOC projects were conducted to benchmark neural network packages available on CRAN. 
 
-   https://summerofcode.withgoogle.com/projects/#6319761942642688 
-   https://summerofcode.withgoogle.com/projects/#5795523770974208
+https://summerofcode.withgoogle.com/projects/#6319761942642688 
+https://summerofcode.withgoogle.com/projects/#5795523770974208 
 
 An initial list was prepared with 69 R packages having the “neural network” keyword either in the package title or in the package description: AMORE, ANN2, appnn, autoencoder, automl, BNN, brnn, Buddle, CaDENCE, cld2, cld3, condmixt, DALEX2, DamiaNN, deepnet, deepNN, DNMF, elmNNRcpp, ELMR, EnsembleBase, evclass, gamlss.add, gcForest, GMDH, GMDH2, GMDHreg, grnn, h2o, hybridEnsemble, isingLenzMC, keras, kerasformula, kerasR, leabRa, learNN, LilRhino, monmlp, neural, neuralnet, NeuralNetTools, NlinTS, nnet, nnetpredint, nnfor, onnx, OptimClassifier, OSTSC, pnn, predictoR, qrnn, QuantumOps, quarrint, radiant.model, rasclass, rcane, rminer, rnn, RSNNS, ruta, simpleNeural, snnR, softmaxreg, spnn, TeachNet, tensorflow, tfestimators, trackdem, TrafficBDE, tsensembler, validann.
 
@@ -14,14 +14,13 @@ The 49 packages::algorithms were tested on 12 datasets provided by the mentors w
 From the summary table, a global score was attributed to each package::algorithm. A first conclusion was the following: 12 packages::algorithms return good results and can be recommanded. 37 packages returned poor results and should be discarded. The datasets, the code, the results and the figures can be found here: 
 
 https://github.com/pkR-pkR/NNbenchmark 
-
 https://github.com/pkR-pkR/NNbenchmarkTemplates 
-
-https://akshajverma.com/NNbenchmarkWeb
+https://akshajverma.com/NNbenchmarkWeb 
 
 Unfortunately, the above results were not published in a formal way as we fall short of time and found some glitches in our evaluation results that require some minor but time-consuming adjustements. For instance, several good packages use under the hood the same optim() function but with a different maximum for the number of iterations. This should be corrected as there is no reason to rank differently these similar algorithms.
 
 Since the end of GSOC 2019, one mentor, Christophe Dutang, has rewritten the test code in a single R markdown file that treats all packages::algorithms in one run. This new code uses a generic part and one template per package. Although more complex, it offers a greater flexibility and permits the automatic export of data and graphic files. Furthermore, it incorporates a second convergence metrics to compare the algorithms. This code can be seen at : 
+
 https://github.com/pkR-pkR/NNbenchmarkTemplates
 
 We believe the evaluation of all neural networks R packages related to regression will be completed by the end of this GSOC 2020. We were too optimistic in 2019.
