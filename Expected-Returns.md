@@ -245,6 +245,7 @@ Students, please email the results of your tests to the mentors and add a link t
 Brian Peterson: brian@braverock.com  
 Justin M. Shea: jshea@roosevelt.edu  
 Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca  
+Soumya Kalra: sokal1456@gmail.com
 
 **Prospective Students:**
 [Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/), [David Carey](https://www.linkedin.com/in/david-carey-54bbab188)
