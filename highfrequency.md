@@ -11,6 +11,7 @@ There is the HighFreq package that provides some functionality to aggregate trad
 **New data management tools**
   * Euronext data support for facilitating research on European stock price determinants
   * Aggregation is now based on calendar time. Business time aggregation is needed (number of ticks, volume increment, volatility increment)
+ * The refreshTime function is quite slow. This function will be optimized to run faster.
   
 **Improved functionality to analyze high frequency data:**
 
@@ -31,13 +32,9 @@ There is the HighFreq package that provides some functionality to aggregate trad
 
 One simulation method could be that of (Bollerslev, Patton, Quaedvlieg (2015). Exploiting the errors: A simple approach for improved volatility forecasting (Appendix))
 
-* Fixing bugs
-  * Some bug
 
 
-**Optional:**
- * Implement multivariate extension to the HAR model function. (I'll find reference later)
- * The refreshTime function is quite slow, I would like to improve the speed of this if time permits.
+
 
 
 
