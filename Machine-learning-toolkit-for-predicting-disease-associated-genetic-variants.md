@@ -51,4 +51,4 @@ Li Chen chen61@iu.edu is a tenure-track Assistant Professor of Medicine and a me
 Students, please post a link to your test results here.
 
 1. Name - Varad Srivastava, [Test_Solution](https://github.com/varadsrivastava/gsoc20_test)
-2. Name - Ye Wang,  [Test Solution] (https://github.com/alfredyewang/R-GSOC-Test)
+2. Name - Ye Wang,  [Test Solution](https://github.com/alfredyewang/R-GSOC-Test)
