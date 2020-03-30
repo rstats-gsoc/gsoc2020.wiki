@@ -248,7 +248,7 @@ Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca
 Soumya Kalra: sokal1456@gmail.com
 
 **Prospective Students:**
-[Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/), [David Carey](https://www.linkedin.com/in/david-carey-54bbab188)
+[Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/), [David Carey](https://www.linkedin.com/in/david-carey-54bbab188), [Raj Patel] (https://www.linkedin.com/in/raj-patel-52298aa8)
 
 ## Note on Proposals
 
