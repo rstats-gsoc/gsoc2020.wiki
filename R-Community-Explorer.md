@@ -76,5 +76,5 @@ You may only need to adapt the code appropriately
 
 Students, please write your name here, and send a link to your solution via email to avoid plagiarism.
 
-1. Name - Meet Bhatnagar, [Project_Results](https://github.com/MeetDarkPow/R-Community-Analysis.git), [Test_Solution](https://github.com/MeetDarkPow/R-Community-Analysis/tree/master/Test%20Solution).
+1. Name - Meet Bhatnagar, [Test_1](https://github.com/MeetDarkPow/R-Community-Analysis/blob/master/Test%20Solution/Test1_Version3.R), [Test_2](https://github.com/MeetDarkPow/R-Community-Analysis/blob/master/Test%20Solution/Test2.R), [Test_3](https://github.com/MeetDarkPow/R-Community-Analysis/blob/master/Test%20Solution/Test3.html).
 2. Name - Anany Sharma
