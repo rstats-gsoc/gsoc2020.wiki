@@ -6,7 +6,7 @@ This project follows Rahman and Vossmeyer (2019) as its motivating literature(he
 
 ## Related work
 
-To the best of my knowledge, several quantile regression packages already exist namely, `quantreg`, `BayesQR`, `MCMCpack`, `bqror`. However, these packages are either based on frequentist frameworks or incapable of handling mixed effects BLD. `BayesQR` can handle a BLD framework, albeit using a Metropolis-within-Gibbs sampler and can only account for random effects. The proposed package aims to complement the existing packages and widen the scope of quantile regression framework to heterogenous binary longitudinal data. Similarly `brq` package implements the idea of Bayesian adaptive Lasso quantile regression.
+To the best of my knowledge, several quantile regression packages already exist namely, `quantreg`, `BayesQR`, `MCMCpack`, `bqror`, `rqPen`. However, these packages are either based on frequentist frameworks or incapable of handling mixed effects BLD. `BayesQR` can handle a BLD framework, albeit using a Metropolis-within-Gibbs sampler and can only account for random effects. The proposed package aims to complement the existing packages and widen the scope of quantile regression framework to heterogenous binary longitudinal data. Similarly `brq` package implements the idea of Bayesian adaptive Lasso quantile regression.
 
 In a recent Bayesian paper, Luo, Lian, and Tian (2012) develop a hierarchical model to estimate the parameters of conditional quantile functions with random effects. The authors do so by adopting an asymmetric Laplace (AL) distribution for the residual errors and suitable prior distributions for the parameters. Sampler for AL distribution is implemented in the `ald` package.
 
@@ -83,7 +83,7 @@ of the tests below.
 
 Evaluating Mentor: Dootika Vats (dootika@iitk.ac.in) is the author and maintainer of R package mcmcse and a contributor on R package stableGR. She was a GSoC student participant in 2015 for this same package and an expert in MCMC output analysis.
 
-Co-Mentor - Adam Maidman (abmaidman@gmail.com), Microsoft, Seattle, is the author and contributor to the CRAN hosed package rqPen and an expert in quantile regression.
+Co-Mentor - Adam Maidman (abmaidman@gmail.com), Microsoft, Seattle, is the author and contributor to the CRAN hosted package rqPen and an expert in quantile regression.
 
 ## Students
 
