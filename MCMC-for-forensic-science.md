@@ -60,3 +60,8 @@ Test Results: https://github.com/sarahab23/MCMC_for_Forensic_Science
 **Solution to Easy Test** : [EasyTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/easy_test.md),\
 **Solution to Medium Test** : [MediumTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/medium_test.md),\
 **Solution to Hard Test** : [HardTest](https://github.com/dA505819/MCMC_for_forensic_science/blob/master/hard_test.md)
+
+- Name: Quazi Irfan \
+Email: quazirfan@gmail.com \
+GitHub profile: https://github.com/quazi-irfan \
+All test solutions: https://github.com/quazi-irfan/R_GSoC_2020
