@@ -81,9 +81,9 @@ The `qbld` package will be submitted to the authors for a peer review. After its
 Students, please contact mentors below after completing at least one
 of the tests below.
 
-Evaluating Mentor: Dootika Vats dootika@iitk.ac.in is the author and maintainer of R package mcmcse and a contributor on R package stableGR. She was a GSoC student participant in 2015 for this same package and an expert in MCMC output analysis.
+Evaluating Mentor: Dootika Vats (dootika@iitk.ac.in) is the author and maintainer of R package mcmcse and a contributor on R package stableGR. She was a GSoC student participant in 2015 for this same package and an expert in MCMC output analysis.
 
-Co-Mentor - Adam Maidman
+Co-Mentor - Adam Maidman (abmaidman@gmail.com), Microsoft, Seattle, is the author and contributor to the CRAN hosed package rqPen and an expert in quantile regression.
 
 ## Students
 
