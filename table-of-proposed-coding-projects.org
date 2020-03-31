@@ -31,7 +31,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | Potential students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |              |
 
 | [[Machine learning toolkit for predicting disease-associated genetic variants]] | Student Proposed | Li Chen| R & python |
-
+| [[QBLD - Quantile Regression for Binary Longitudinal Data]] | Student Proposed | Dootika Vats | C++           |
 
 
 Project ideas have a 'Status' column which describes the current
