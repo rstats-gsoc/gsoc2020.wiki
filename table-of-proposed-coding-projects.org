@@ -12,9 +12,9 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
 | [[Asymptotic complexity testing]]   | Potential students | TD Hocking, N Bokde                |                  |
 | [[Animated interactive ggplots]] | Potential students | TD Hocking, F Khan    | JavaScript       |
-| [[rtracklayer improvements]]        | Potential student | TD Hocking, M Lawrence   | C                |
+| [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | Potential students | TD Hocking, G Rigaill    | JavaScript       |
-| [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez, M V Sepúlveda             | -                |
+| [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
 | [[MiniZinc Interface for R]]        | Potential student | L Kotthoff, HW Borchers, G Tack | Python, MiniZinc |
 | [[R Community Explorer]]         | Potential student | Ben Ubah, Rick Pack, G Daroczi      |      JavaScript            |
 | [[bddashboard: Interactive Biodiversity Data Dashboard]] |Student Proposed| Thiloshon Nagarajah, Vijay Barve, Tomer Gueta| JavaScript |
@@ -22,16 +22,16 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[rsqliteadmin : sqlite admin tool in R shiny]] | Potential students | Vijay Barve, Thiloshon Nagarajah, Narayani Barve | |
 | [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Narayani Barve, Vijay Barve, A. Townsend Peterson| |
 | [[mcmcse: updates, cleanup, and efficiency]] | Potential student  | Dootika Vats, James Flegal| C++            |
-| [[Validation of NN packages]] | Potential student  | Patrice Kiener, Christophe Dutang, John Nash| R            |
 | [[A comparative study of uniform high dimensional samplers]] | Potential student | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R           |
 | [[Better solvers for the SLOPE package]] | Potential student | Johan Larsson, Jonas Wallin | C++            |
-| [[Expected Returns]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Soumya Kalra, Erol Biceroglu, and Peter Carl | R            |
+| [[Expected Returns]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, and Peter Carl | R            |
 | [[hyperSpec]] | needs students | Claudia Beleites, Bryan Hanson, Roman Kiselev | (python is optional)            |
-| [[bdverse's development and QA frameworks]] | Potential students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
-| [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | Potential students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |              |
+| [[bdverse's development and QA frameworks]] | needs students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
+| [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |      
 
 | [[Machine learning toolkit for predicting disease-associated genetic variants]] | Student Proposed | Li Chen| R & python |
-| [[QBLD - Quantile Regression for Binary Longitudinal Data]] | Student Proposed | Dootika Vats, Adam Maidman | C++           |
+
+     |
 
 
 Project ideas have a 'Status' column which describes the current
