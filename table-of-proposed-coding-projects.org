@@ -12,7 +12,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
 | [[Asymptotic complexity testing]]   | Potential students | TD Hocking, N Bokde                |                  |
 | [[Animated interactive ggplots]] | Potential students | TD Hocking, F Khan    | JavaScript       |
-| [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
+| [[rtracklayer improvements]]        | Potential student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | Potential students | TD Hocking, G Rigaill    | JavaScript       |
 | [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez, M V Sepúlveda             | -                |
 | [[MiniZinc Interface for R]]        | Potential student | L Kotthoff, HW Borchers, G Tack | Python, MiniZinc |
