@@ -32,6 +32,8 @@ Selected events from the [[https://developers.google.com/open-source/gsoc/timeli
 |--------+-----------------------|
 | Feb 20 | List of accepted orgs published |
 | March 31 | Student applications due  |
+| April 21 | Student slot requests due from Org Admins |
+| April 30 | Student Project selections due from Org Admins |
 | May 4  | Accepted students/projects announced |
 | May 4 - 31 | Community bonding period |
 | June 1 - Aug 31 | Student coding period |
