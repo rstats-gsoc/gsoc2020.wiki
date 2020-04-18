@@ -26,6 +26,8 @@ The purpose of this work is to provide R users with a comprehensive machine lear
 
 Li Chen chen61@iu.edu is a tenure-track Assistant Professor of Medicine and a member in the Center for Computational Biology and Bioinformatics at Indiana University School of Medicine (IUSM). He was a previous mentor of GSOC and published multiple R CRAN packages.
 
+Xiao Qin xqin@auburn.edu is a full Professor in Department of Computer Science and Software Engineering at Auburn University.
+
 # Tests for potential students
 
 ## Easy
