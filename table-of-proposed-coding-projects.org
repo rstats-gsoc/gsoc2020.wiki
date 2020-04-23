@@ -28,7 +28,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[hyperSpec]] | needs students | Claudia Beleites, Bryan Hanson, Roman Kiselev | (python is optional)            |
 | [[bdverse's development and QA frameworks]] | needs students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
 | [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |      
-
+| [[QBLD - Quantile Regression for Binary Longitudinal Data]] | Student Proposed | Dootika Vats, Adam Maidman | C++  |         
 | [[Machine learning toolkit for predicting disease-associated genetic variants]] | Student Proposed | Li Chen| R & python |
 
      |
