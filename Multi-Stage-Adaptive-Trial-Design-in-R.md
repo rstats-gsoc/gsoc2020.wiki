@@ -40,11 +40,24 @@ Telephone(s): 213-263-1338
 Email(s): lian455@usc.edu  
 Other communications channels: Skype/Google+, etc. : skype account: lian455_1  
 
-### Student affiliation
+### Student Affiliation
 Institution: Georgia Institute of Technology
 Program: Master of Computational Science & Engineering
 Stage of completion: Second Year
 Contact to verify: Nirvana E. Edwards, nirvana.edwards@cc.gatech.edu
+
+### Schedule Conflicts 
+No conflicts.
+
+### Mentors
+Yes, I have contacted with my mentors. I completed the test and sent them the test program via email.
+
+### Management of Coding Project
+We will manage the project in github with daily commit. A decreasing commit frequency indicates I encounter some problems that require discussion. 
+
+### Test
+Describe the qualification test that you have submitted to you project mentors. If feasible, include code, details, output, and example of similar coding problems that you have solved.
+
 
 ## References
 
