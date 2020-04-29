@@ -27,9 +27,9 @@ Medium: Add some new Bayes constraints and increase the problem size.
 Hard: Since the core code should be implemented in C/C++. Write a simple package implementing Matrix multiplication. The main code should use C/C++.
 Mentors
 
-## Mentor 1: Ethan Fang, Assistant Professor, Penn State University
-
-## Mentor 2: Tuo Zhao, Assistant Professor, Georgia Tech
+## Mentors
+* Ethan Fang, Assistant Professor, Penn State University
+* Tuo Zhao, Assistant Professor, Georgia Tech
 
 ## References
 
