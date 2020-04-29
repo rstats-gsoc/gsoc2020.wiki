@@ -7,6 +7,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | Proposal                        | Status       | Mentors                  | Non-R languages? |
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
+| [[Multi Stage Adaptive Trial Design in R]] | Potential students | Tuo Zhao, Ethan Fang | R, C++            |
 | [[MCMC for forensic science]] | Potential students | TD Hocking, E Serra| C/C++            |
 | [[re2r back on CRAN]] | Need student | TD Hocking, Q Wenfeng| C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
