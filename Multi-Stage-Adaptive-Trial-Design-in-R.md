@@ -32,7 +32,13 @@ Mentors
 * Tuo Zhao, Assistant Professor, Georgia Tech, tourzhao@gatech.edu
 
 ## Perspective Students
-[Chen Liang](https://github.com/cliang1453)
+
+### Contact Information
+Student name: Chen Liang  
+Student postal address: 848 Spring St NW, Apt 912, Atlanta, GA 30308  
+Telephone(s): 213-263-1338  
+Email(s): lian455@usc.edu  
+Other communications channels: Skype/Google+, etc. : skype account: lian455_1  
 
 ## References
 
