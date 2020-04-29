@@ -28,8 +28,8 @@ Hard: Since the core code should be implemented in C/C++. Write a simple package
 Mentors
 
 ## Mentors
-* Ethan Fang, Assistant Professor, Penn State University
-* Tuo Zhao, Assistant Professor, Georgia Tech
+* Ethan Fang, Assistant Professor, Penn State University, xxf13@psu.edu
+* Tuo Zhao, Assistant Professor, Georgia Tech, tourzhao@gatech.edu
 
 ## Perspective Students
 [Chen Liang](https://github.com/cliang1453)
