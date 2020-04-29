@@ -31,6 +31,9 @@ Mentors
 * Ethan Fang, Assistant Professor, Penn State University
 * Tuo Zhao, Assistant Professor, Georgia Tech
 
+## Perspective Students
+[Chen Liang](https://github.com/cliang1453)
+
 ## References
 
 [1] Rosenblum M, Fang E, Liu H. Optimal, two-stage, adaptive enrichment designs for randomized trials using sparse linear programming, 2017.
