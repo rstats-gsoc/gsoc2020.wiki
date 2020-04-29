@@ -40,6 +40,12 @@ Telephone(s): 213-263-1338
 Email(s): lian455@usc.edu  
 Other communications channels: Skype/Google+, etc. : skype account: lian455_1  
 
+### Student affiliation
+Institution: Georgia Institute of Technology
+Program: Master of Computational Science & Engineering
+Stage of completion: Second Year
+Contact to verify: Nirvana E. Edwards, nirvana.edwards@cc.gatech.edu
+
 ## References
 
 [1] Rosenblum M, Fang E, Liu H. Optimal, two-stage, adaptive enrichment designs for randomized trials using sparse linear programming, 2017.
