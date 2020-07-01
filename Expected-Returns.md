@@ -225,6 +225,7 @@ Students, please contact mentors below after completing at least one of the test
 - [Erol Biceroglu, Senior Investment Policy Analyst](https://www.linkedin.com/in/erolbiceroglu/)
 - [Peter Carl, Portfolio Manager](https://www.linkedin.com/in/peter-carl-59160/)
 - [Soumya Kalra, Senior Quantitative Risk Specialist](https://www.linkedin.com/in/soumyakalra/)
+- [Jasen Mackie, Product Owner - Algorithmic Trading](https://www.linkedin.com/in/jasenmackie/)
 
 ## Tests
 
@@ -247,8 +248,8 @@ Justin M. Shea: jshea@roosevelt.edu
 Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca  
 Soumya Kalra: sokal1456@gmail.com
 
-**Prospective Students:**
-[Anshul Goel](https://www.linkedin.com/in/anshul-goel-929111106/), [David Carey](https://www.linkedin.com/in/david-carey-54bbab188), [Raj Patel](https://www.linkedin.com/in/raj-patel-52298aa8)
+**Student Mentee:**
+[Vito Listingi](https://www.linkedin.com/in/vito-lestingi/)
 
 ## Note on Proposals
 
