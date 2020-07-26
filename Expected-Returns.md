@@ -249,7 +249,7 @@ Erol Biceroglu: erol.biceroglu@alumni.utoronto.ca
 Soumya Kalra: sokal1456@gmail.com
 
 **Student Mentee:**
-[Vito Listingi](https://www.linkedin.com/in/vito-lestingi/)
+[Vito Lestingi](https://www.linkedin.com/in/vito-lestingi/)
 
 ## Note on Proposals
 
