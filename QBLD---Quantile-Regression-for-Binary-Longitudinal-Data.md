@@ -1,3 +1,6 @@
+## qbld: R package
+[Github Repo](https://github.com/ayushmclaren/qbld)
+
 ## Background
 
 Panel data have been attractive for understanding behaviour and dynamics, the modelling complexities involved have moved attention away from the data’s unique capacities. Modeling features such as a binary outcome variable or a quantile analysis, which are relatively straightforward to implement with cross-sectional data, are challenging and computationally burdensome for panel data. However, these features are important as they allow for the modelling of probabilities and lead to a richer view of how the covariates influence the outcome variable. For limited dependent variables, the concern is modelling the latent utility differential in the quantile framework, since the response variable takes limited values and does not yield continuous quantiles. 
