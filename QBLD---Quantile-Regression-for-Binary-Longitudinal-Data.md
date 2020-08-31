@@ -1,5 +1,5 @@
 ## qbld: R package
-[Github Repo](https://github.com/ayushmclaren/qbld)
+Please find the final output for this project [here.](https://github.com/ayushmclaren/qbld)
 
 ## Background
 
