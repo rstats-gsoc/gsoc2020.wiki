@@ -8,7 +8,7 @@ Test and post a link to your solution on the proposal's wiki page.
 |---------------------------------+--------------+--------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]      |              |                          |                  |
 | [[Multi Stage Adaptive Trial Design in R]] | Potential students | Tuo Zhao, Ethan Fang | C++            |
-| [[MCMC for forensic science]] | Potential students | TD Hocking, E Serra| C/C++            |
+| [[MCMC for forensic science]] | No students found | TD Hocking, E Serra| C/C++            |
 | [[re2r back on CRAN]] | No students found| TD Hocking, Q Wenfeng| C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
 | [[Asymptotic complexity testing]]   | [[https://anirban166.github.io/posts/][Blog]], [[https://github.com/Anirban166/testComplexity][Package]] | TD Hocking, N Bokde                |                  |
