@@ -19,7 +19,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[MiniZinc Interface for R]]        | Potential student | L Kotthoff, HW Borchers, G Tack | Python, MiniZinc |
 | [[R Community Explorer]]         | Potential student | Ben Ubah, Rick Pack, G Daroczi      |      JavaScript            |
 | [[bddashboard: Interactive Biodiversity Data Dashboard]] |Student Proposed| Thiloshon Nagarajah, Vijay Barve, Tomer Gueta| JavaScript |
-| [[highfrequency]] |Potential student| Kris Boudt, Onno Kleen, Nabil Bouamara|C++|
+| [[highfrequency]] |[[https://github.com/emilsjoerup/highfrequency/blob/Final_Evaluation_Archive/GSoC2020.md][Report]], [[https://github.com/emilsjoerup/highfrequency/tree/Final_Evaluation_Archive][Package:Github]]| Kris Boudt, Onno Kleen, Nabil Bouamara|C++|
 | [[rsqliteadmin : sqlite admin tool in R shiny]] | Potential students | Vijay Barve, Thiloshon Nagarajah, Narayani Barve | |
 | [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Narayani Barve, Vijay Barve, A. Townsend Peterson| |
 | [[mcmcse: updates, cleanup, and efficiency]] | Potential student  | Dootika Vats, James Flegal| C++            |
