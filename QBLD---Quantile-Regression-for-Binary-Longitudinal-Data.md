@@ -1,5 +1,7 @@
 ## qbld: R package
-Please find the final output for this project [here.](https://github.com/ayushmclaren/qbld)
+This R package is now on CRAN, and its preferred URL is <https://CRAN.R-project.org/package=qbld>.
+ 
+You may find a developmental Github repository [here.](https://github.com/ayushmclaren/qbld)
 
 ## Background
 
