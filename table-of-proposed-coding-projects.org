@@ -26,7 +26,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[A comparative study of uniform high dimensional samplers]] | Potential student | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R           |
 | [[Better solvers for the SLOPE package]] | Potential student | Johan Larsson, Jonas Wallin | C++            |
 | [[Expected Returns]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, Jasen Mackie, Soumya Kalra, and Peter Carl | R            |
-| [[hyperSpec]] | needs students | Claudia Beleites, Bryan Hanson, Roman Kiselev | (python is optional)            |
+| [[hyperSpec]] | [blog](https://eoduniyi.github.io/hyperSpec.gsoc2020/) | Claudia Beleites, Bryan Hanson, Roman Kiselev | (python is optional)            |
 | [[bdverse's development and QA frameworks]] | needs students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
 | [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |      |
 | [[QBLD - Quantile Regression for Binary Longitudinal Data]] | [[ https://CRAN.R-project.org/package=qbld][Package:CRAN]], [[https://github.com/ayushmclaren/qbld][Package:GitHub]], [[https://github.com/ayushmclaren/ExplainIt/blob/master/Using%20qbld.pdf][Vignette]] | Dootika Vats, Adam Maidman | C++  |         
