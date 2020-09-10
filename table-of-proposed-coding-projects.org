@@ -31,7 +31,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | needs students | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |      |
 | [[QBLD - Quantile Regression for Binary Longitudinal Data]] | [[ https://CRAN.R-project.org/package=qbld][Package:CRAN]], [[https://github.com/ayushmclaren/qbld][Package:GitHub]], [[https://github.com/ayushmclaren/ExplainIt/blob/master/Using%20qbld.pdf][Vignette]] | Dootika Vats, Adam Maidman | C++  |         
 | [[Machine learning toolkit for predicting disease-associated genetic variants]] | Student Proposed | Li Chen| R & python |
-
+| [[A package for robust-GARCH model]] | [[https://github.com/EchoRLiu/robustGarch][Package: Github]], [[https://github.com/EchoRLiu/robustGarch/blob/master/vignettes/robustGarch_Vignette.pdf][Vignette]]| R. Douglas Martin, Daniel Hanson, Alexios Galanos | C++ optional |
      |
 
 
