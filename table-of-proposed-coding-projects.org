@@ -12,7 +12,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[re2r back on CRAN]] | No students found| TD Hocking, Q Wenfeng| C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
 | [[Asymptotic complexity testing]]   | [[https://anirban166.github.io/posts/][Blog]], [[https://github.com/Anirban166/testComplexity][Package]] | TD Hocking, N Bokde                |                  |
-| [[Animated interactive ggplots]] | Potential students | TD Hocking, F Khan    | JavaScript       |
+| [[Animated interactive ggplots]] | [[https://lazycipher.js.org/animint2-blog][Blog]], [[https://lazycipher.js.org/gsoc-commits.html][Commits]] | TD Hocking, F Khan    | JavaScript       |
 | [[rtracklayer improvements]]        | Need student | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | [[https://julianstanley.github.io/gfpopgui/][Blog]], [[https://github.com/julianstanley/gfpopgui][Package]] | TD Hocking, G Rigaill    | JavaScript       |
 | [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
