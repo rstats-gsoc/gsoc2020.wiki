@@ -25,7 +25,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[mcmcse: updates, cleanup, and efficiency]] | Potential student  | Dootika Vats, James Flegal| C++            |
 | [[A comparative study of uniform high dimensional samplers]] | Potential student | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R           |
 | [[Better solvers for the SLOPE package]] | Potential student | Johan Larsson, Jonas Wallin | C++            |
-| [[Expected Returns]] | needs students | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, Jasen Mackie, Soumya Kalra, and Peter Carl | R            |
+| [[Expected Returns]] | [[https://github.com/JustinMShea/ExpectedReturns][Package]], [[https://gist.github.com/vi-to/c923a3c1af3b5c51b857cb568f94d51d][Final report]] | Prof. Justin M. Shea, Prof. Brian Peterson, Erol Biceroglu, Jasen Mackie, Soumya Kalra, and Peter Carl | R            |
 | [[hyperSpec]] | [[https://eoduniyi.github.io/hyperSpec.gsoc2020/][Blog]]| Claudia Beleites, Bryan Hanson, Roman Kiselev | (python is optional)            |
 | [[bdverse's development and QA frameworks]] | needs students | Tomer Gueta, Thiloshon Nagarajah, Vijay Barve | Shiny, Docker, Linux            |
 | [[Enhancing bdchecks: a biodiversity data quality checks system in R]] | [[https://github.com/bd-R/bdchecks/commits/dev?author=Martis6][Github commits]] | Povilas Gibas, Tomer Gueta, Thiloshon Nagarajah, Vijay Barve |      |
