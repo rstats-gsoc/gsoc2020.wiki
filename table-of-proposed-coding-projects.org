@@ -21,7 +21,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[bddashboard: Interactive Biodiversity Data Dashboard]] |Student Proposed| Thiloshon Nagarajah, Vijay Barve, Tomer Gueta| JavaScript |
 | [[highfrequency]] |[[https://github.com/emilsjoerup/highfrequency/blob/Final_Evaluation_Archive/GSoC2020.md][Report]], [[https://github.com/emilsjoerup/highfrequency/tree/Final_Evaluation_Archive][Package:Github]]| Kris Boudt, Onno Kleen, Nabil Bouamara|C++|
 | [[rsqliteadmin : sqlite admin tool in R shiny]] | Potential students | Vijay Barve, Thiloshon Nagarajah, Narayani Barve | |
-| [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | Student Proposed | Narayani Barve, Vijay Barve, A. Townsend Peterson| |
+| [[biosurvey: Biological Survey Planning Considering Hutchinson’s Duality]] | [[https://github.com/claununez/biosurvey][Package: GitHub]] | Narayani Barve, Vijay Barve, Tomer Gueta| |
 | [[mcmcse: updates, cleanup, and efficiency]] | Potential student  | Dootika Vats, James Flegal| C++            |
 | [[A comparative study of uniform high dimensional samplers]] | Potential student | A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R           |
 | [[Better solvers for the SLOPE package]] | Potential student | Johan Larsson, Jonas Wallin | C++            |
