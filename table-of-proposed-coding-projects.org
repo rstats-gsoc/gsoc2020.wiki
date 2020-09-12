@@ -15,7 +15,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Animated interactive ggplots]] | [[https://lazycipher.js.org/animint2-blog][Blog]], [[https://lazycipher.js.org/gsoc-commits.html][Commits]] | TD Hocking, F Khan    | JavaScript       |
 | [[rtracklayer improvements]]        | [[https://gist.github.com/sanchit-saini/d6f3b31313c4db10360a4eed1ef4086b][Final report]] | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | [[https://julianstanley.github.io/gfpopgui/][Blog]], [[https://github.com/julianstanley/gfpopgui][Package]] | TD Hocking, G Rigaill    | JavaScript       |
-| [[rco: The R Code Optimizer]]       | Need student | JC Rodriguez             | -                |
+| [[rco: The R Code Optimizer]]       | [[https://rpubs.com/hinduBale/gsoc2020_final_report][Final Report]] | JC Rodriguez             | -                |
 | [[MiniZinc Interface for R]]        | Potential student | L Kotthoff, HW Borchers, G Tack | Python, MiniZinc |
 | [[R Community Explorer]]         | Potential student | Ben Ubah, Rick Pack, G Daroczi      |      JavaScript            |
 | [[bddashboard: Interactive Biodiversity Data Dashboard]] |Student Proposed| Thiloshon Nagarajah, Vijay Barve, Tomer Gueta| JavaScript |
