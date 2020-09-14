@@ -4,7 +4,7 @@ The goal of this project is to evaluate and verify the accuracy of R packages th
 
 ## Related work
 
-This is a follow up of the [[https://github.com/rstats-gsoc/gsoc2019/wiki/Neural-Network-package-validation][2019 project]] 
+This is a follow up of the [2019 projectApos](https://github.com/rstats-gsoc/gsoc2019/wiki/Neural-Network-package-validation) 
 
 ## Details of your coding project
 
