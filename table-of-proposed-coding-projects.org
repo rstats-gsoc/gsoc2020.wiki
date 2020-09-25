@@ -11,7 +11,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[MCMC for forensic science]] | No students found | TD Hocking, E Serra| C/C++            |
 | [[re2r back on CRAN]] | No students found| TD Hocking, Q Wenfeng| C++            |
 | [[grpc]] | Need student | N Fultz, G Daroczi| C/C++            |
-| [[Asymptotic complexity testing]]   | [[https://anirban166.github.io/posts/][Blog]], [[https://github.com/Anirban166/testComplexity][Package]] | TD Hocking, N Bokde                |                  |
+| [[Asymptotic complexity testing]]   | [[https://anirban166.github.io/testComplexity/articles/testComplexity.html][General Vignette]], [[https://anirban166.github.io/posts/][Blog]], Package: [[https://github.com/Anirban166/testComplexity][Github]], [[https://cloud.r-project.org/web/packages/testComplexity/index.html][CRAN]] | TD Hocking, N Bokde                |                  |
 | [[Animated interactive ggplots]] | [[https://lazycipher.js.org/animint2-blog][Blog]], [[https://lazycipher.js.org/gsoc-commits.html][Commits]] | TD Hocking, F Khan    | JavaScript       |
 | [[rtracklayer improvements]]        | [[https://gist.github.com/sanchit-saini/d6f3b31313c4db10360a4eed1ef4086b][Final report]] | TD Hocking, M Lawrence   | C                |
 | [[Constrained changepoint GUI]]     | [[https://julianstanley.github.io/gfpopgui/][Blog]], [[https://github.com/julianstanley/gfpopgui][Package]] | TD Hocking, G Rigaill    | JavaScript       |
