@@ -92,4 +92,4 @@ Co-Mentor - Adam Maidman (abmaidman@gmail.com), Microsoft, Seattle, is the autho
 
 ## Students
 
-Ayush Agarwal [Github](https://github.com/ayushmclaren) 
+[Ayush Agarwal](http://ayushmclaren.github.io/) [Github](https://github.com/ayushmclaren) 
