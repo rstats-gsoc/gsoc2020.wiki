@@ -71,23 +71,17 @@ Students, please [contact us in the **hyperSpec** GSoC 2020 issue](https://githu
 
 ### Medium
 
-- Fork **hyperSpec** from github, use **lintr** to standardize code formatting, and submit a pull request with the improved code.
-
 ### Hard
 
 - **[hyperSpec.tidyverse](https://github.com/cbeleites/hyperSpec.tidyverse)** has some issues marked as good first issue. Note in the issue thread that you'll tackle this, fork the repo and write code, documentation, unit test and a brief explanation how to use this in the vignette and submit a pull request. 
 
-- Fork **hyperSpec** from github, use **covr** to find some function that does not yet have unit tests and write a unit test for one of these functions. Both **hyperSpec** and **hyperSpec.tidyverse** have their unittests in the `.R` files after the respective function definition, using a custom function `test<-` to attach them to the function in question. Unit tests for file import functions count as very hard, see below - but for other functions the testing can be done without the need to set up `make` etc.
+- Fork **hyperSpec** or any of the packages in `r-hyperspec/` from github, use **covr** to find some function that does not yet have unit tests and write a unit test for one of these functions. These packages have their unittests in the `.R` files after the respective function definition, using a custom function `test<-` to attach them to the function in question. Unit tests for file import functions count as very hard, see below - but for other functions the testing can be done without the need to set up `make` etc.
 
 ### Very hard
 
-- Set up a github repo and a package skeleton and copy a hyperspec `qplot` function into the new package. Write one unit test.
 - Set up a github repo and a package skeleton and copy file import code, test files and if available also unit test code for one particular file format into the new package. Write one (additional) unit test.
 
 ## Solutions of tests
 
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
-### 1. Massina Eloundou, [Github profile](https://github.com/mtek-zeus/gsoc2020), [Solution](https://github.com/mtek-zeus/gsoc2020)
-### 2. Vishesh Tripathi,[Github Profile](https://github.com/12VISHESH), [Solution](https://github.com/12VISHESH/hperSpec_task)
-### 3. ERICK ODUNIYI, [GITHUB PROFILE](https://github.com/eoduniyi), [SOLUTION](https://github.com/eoduniyi/hyperSpec.gsoc2020)
